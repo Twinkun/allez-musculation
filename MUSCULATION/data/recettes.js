@@ -147,7 +147,7 @@
     r03: { titre: "Thon · Riz Basmati · Brocolis Vapeur",
       note: "La recette la plus rapide de la liste. <strong>Le piège classique : cuire le brocoli trop longtemps</strong> — au-delà de 7-8 min de vapeur il devient mou, jaunit et prend un goût soufré. L'huile de sésame grillé ne cuit pas : elle se met en finition ou dans la sauce, sinon elle perd son arôme.",
       lignes: [
-        {"q":"2 boîtes","nom":"Thon au naturel","note":"~200 g net égoutté. Impérativement \"au naturel\", pas à l'huile — on contrôle ainsi les lipides","a":[["thon",200]]},
+        {"q":"2 boîtes","nom":"Thon au naturel","note":"~200 g net égoutté. Impérativement « au naturel », pas à l'huile — on contrôle ainsi les lipides","a":[["thon",200]]},
         {"q":"45 g","nom":"Riz basmati sec","note":"Donne ~130 g cuit","a":[["basmati_cru",45]]},
         {"q":"250 g","nom":"Brocolis (bouquets)","note":"","a":[["brocoli",250]]},
         {"q":"2 CS","nom":"Sauce soja réduite en sel","note":"","a":[["saucesoja",34]]},
@@ -161,7 +161,7 @@
       lignes: [
         {"q":"150 g","nom":"Blanc de poulet, dés de 2 cm","note":"","a":[["poulet",150]]},
         {"q":"100 g","nom":"Lentilles corail sèches","note":"Ne pas faire tremper — les lentilles corail cuisent directement","a":[["lentillecorail",100]]},
-        {"q":"100 ml","nom":"Lait de coco léger (14% MG)","note":"Pas du lait de coco entier à 24% — trop calorique","a":[["coco14",100]]},
+        {"q":"100 ml","nom":"Lait de coco léger (14 % MG)","note":"Pas du lait de coco entier à 24 % — trop calorique","a":[["coco14",100]]},
         {"q":"300 ml","nom":"Bouillon de poulet faible en sel","note":"","a":[["bouillon",300]]},
         {"q":"1 CS","nom":"Curry en poudre","note":"","a":[["curry",6]]},
         {"q":"½ cc","nom":"Curcuma moulu","note":"","a":[]},
@@ -174,7 +174,7 @@
     r05: { titre: "Cabillaud en Papillote · Patate Douce · Brocoli",
       note: "Le cabillaud est un poisson très maigre : environ <span data-alim=\"cabillaud.p\"></span> g de protéines pour 100 g cru, presque sans graisse. En papillote, les jus de cuisson restent avec le poisson. <strong>Erreur classique : ouvrir la papillote trop tôt</strong> — la vapeur s'échappe et la cuisson devient imprévisible.",
       lignes: [
-        {"q":"220 g","nom":"Filet de cabillaud","note":"Aussi appelé morue fraîche. Surgelé convient très bien — décongeler 2h au réfrigérateur avant, jamais au micro-ondes","a":[["cabillaud",220]]},
+        {"q":"220 g","nom":"Filet de cabillaud","note":"Aussi appelé morue fraîche. Surgelé convient très bien — décongeler 2 h au réfrigérateur avant, jamais au micro-ondes","a":[["cabillaud",220]]},
         {"q":"1 CS","nom":"Huile d'olive","note":"","a":[["huileolive",13.5]]},
         {"q":"2","nom":"Gousses d'ail (lamelles fines)","note":"","a":[["ail",8]]},
         {"q":"½","nom":"Citron (rondelles + jus)","note":"","a":[["citron",20]]},
@@ -198,7 +198,7 @@
     r07: { titre: "Soba Froides · Poulet · Sauce Tsuyu",
       note: "Le sarrasin n'est pas une céréale mais une graine, sans gluten : vérifie l'étiquette, beaucoup de soba contiennent surtout du blé. La <strong>sauce tsuyu maison</strong> permet de doser le sel. Le pochage du poulet se fait en grande quantité (4-5 blancs) et se garde 3 jours au réfrigérateur.",
       lignes: [
-        {"q":"100 g","nom":"Nouilles soba sèches (100% sarrasin)","note":"Lire la composition : certaines soba contiennent jusqu'à 70% de blé ordinaire. Choisir 100 % sarrasin (sans gluten)","a":[["soba",100]]},
+        {"q":"100 g","nom":"Nouilles soba sèches (100 % sarrasin)","note":"Lire la composition : certaines soba contiennent jusqu'à 70 % de blé ordinaire. Choisir 100 % sarrasin (sans gluten)","a":[["soba",100]]},
         {"q":"160 g","nom":"Blanc de poulet","note":"","a":[["poulet",160]]},
         {"q":"3 CS","nom":"Sauce soja","note":"","a":[["saucesoja",51]]},
         {"q":"2 CS","nom":"Mirin (vin de riz doux)","note":"","a":[["mirin",34]]},
@@ -211,7 +211,7 @@
       note: "Œuf entier, jaune compris : protéines de très bonne qualité, choline et vitamine D. <strong>L'omelette baveuse au centre</strong> n'est pas une question de goût : la cuisson continue dans l'assiette avec la chaleur résiduelle. Une omelette bien cuite dans la poêle est trop cuite dans l'assiette.",
       lignes: [
         {"q":"5","nom":"Œufs entiers","note":"Œufs Label Rouge ou bio si possible — jaune plus orangé = plus de lutéine et bêta-carotène","a":[["oeuf",260]]},
-        {"q":"100 g","nom":"Jambon blanc épais en dés","note":"Sans nitrites si possible (code \"sans\" ou \"- de 50mg/kg\"). Les tranches fines conviennent aussi","a":[["jambon",100]]},
+        {"q":"100 g","nom":"Jambon blanc épais en dés","note":"Sans nitrites si possible (code « sans » ou « - de 50 mg/kg »). Les tranches fines conviennent aussi","a":[["jambon",100]]},
         {"q":"½","nom":"Poivron rouge en brunoise","note":"","a":[["poivron",80]]},
         {"q":"4","nom":"Champignons de Paris émincés","note":"","a":[["champignon",60]]},
         {"q":"200 g","nom":"Patate douce en cubes (à rôtir)","note":"","a":[["patatedouce",200]]},
@@ -221,7 +221,7 @@
     r09: { titre: "Crevettes Sautées · Riz · Épinards · Ail",
       note: "Les crevettes font partie des aliments les plus riches en protéines pour leurs calories. La règle se résume au <strong>C contre O</strong> : en forme de C, elles sont cuites ; en forme de O, trop cuites. Tout se joue en 30 secondes. Poêle froide ou trop pleine : cuis en deux fois. L'ail brûlé est amer : toujours en fin de cuisson.",
       lignes: [
-        {"q":"200 g","nom":"Crevettes décortiquées crues","note":"Surgelées conviennent. Décongeler 1h au frigo ou 15 min dans eau froide. Jamais au micro-ondes — elles commencent à cuire","a":[["crevette",200]]},
+        {"q":"200 g","nom":"Crevettes décortiquées crues","note":"Surgelées conviennent. Décongeler 1 h au frigo ou 15 min dans eau froide. Jamais au micro-ondes — elles commencent à cuire","a":[["crevette",200]]},
         {"q":"45 g","nom":"Riz basmati sec","note":"","a":[["basmati_cru",45]]},
         {"q":"1 grosse","nom":"Poignée épinards frais","note":"","a":[["epinard",50]]},
         {"q":"4","nom":"Gousses d'ail émincées","note":"","a":[["ail",16]]},
@@ -233,7 +233,7 @@
     r10: { titre: "Gyudon · Bœuf Oignon · Riz",
       note: "Le gyudon est un classique de la restauration rapide japonaise. Le secret des tranches très fines : <strong>20 min de congélation du bœuf avant la découpe</strong>, la chair semi-ferme permet des tranches de 1-2 mm. L'œuf mollet lie le bol. Le shichimi (mélange de 7 épices) donne le relief.",
       lignes: [
-        {"q":"180 g","nom":"Bœuf émincé très finement","note":"Technique : congeler le steak 20 min pour qu'il soit semi-ferme, puis couper en tranches de 2mm au couteau bien affûté. Ou utiliser des tranches à fondue / shabu-shabu déjà prêtes","a":[["boeuf",180]]},
+        {"q":"180 g","nom":"Bœuf émincé très finement","note":"Technique : congeler le steak 20 min pour qu'il soit semi-ferme, puis couper en tranches de 2 mm au couteau bien affûté. Ou utiliser des tranches à fondue / shabu-shabu déjà prêtes","a":[["boeuf",180]]},
         {"q":"1 gros","nom":"Oignon jaune, demi-lunes fines","note":"","a":[["oignon",150]]},
         {"q":"3 CS","nom":"Sauce soja","note":"","a":[["saucesoja",51]]},
         {"q":"2 CS","nom":"Mirin","note":"","a":[["mirin",34]]},
@@ -256,12 +256,12 @@
         {"q":"½","nom":"Citron (jus) + 1 cc moutarde + basilic frais","note":"","a":[["citron",20],["moutarde",5]]},
         {"q":"opt.","nom":"2 filets d'anchois (umami)","note":"","a":[]}
       ] },
-    r12: { titre: "Steak Haché 5% · Pâtes Complètes · Sauce Tomate Maison",
+    r12: { titre: "Steak Haché 5 % · Pâtes Complètes · Sauce Tomate Maison",
       note: "Le bœuf haché 5 % apporte protéines, fer héminique et zinc. <strong>Astuce eau de cuisson</strong> : une louche d'eau de pâtes, chargée d'amidon, lie la sauce et l'émulsionne avec l'huile, sans crème.",
       lignes: [
-        {"q":"200 g","nom":"Steak haché bœuf 5% MG","note":"5% MG = maigre et protéiné. Éviter le 15-20% pour ce plat : trop de graisses saturées, moins de protéines","a":[["hache5",200]]},
+        {"q":"200 g","nom":"Steak haché bœuf 5 % MG","note":"5 % MG = maigre et protéiné. Éviter le 15-20 % pour ce plat : trop de graisses saturées, moins de protéines","a":[["hache5",200]]},
         {"q":"100 g","nom":"Pâtes complètes sèches","note":"Plus de fibres et de magnésium que les pâtes blanches (index glycémique voisin)","a":[["patescompletes",100]]},
-        {"q":"1 boîte","nom":"Tomates pelées entières (400g)","note":"","a":[["tomatepelee",400]]},
+        {"q":"1 boîte","nom":"Tomates pelées entières (400 g)","note":"","a":[["tomatepelee",400]]},
         {"q":"1","nom":"Oignon jaune émincé en dés fins","note":"","a":[["oignon",110]]},
         {"q":"2","nom":"Gousses d'ail","note":"","a":[["ail",8]]},
         {"q":"20 g","nom":"Parmesan râpé (finition)","note":"","a":[["parmesan",20]]},
@@ -287,7 +287,7 @@
         {"q":"1,5 CS","nom":"Pâte miso blanche (shiro miso)","note":"Shiro miso = plus doux, moins salé que le miso rouge. Disponible en épicerie asiatique ou bio","a":[["miso",27]]},
         {"q":"150 g","nom":"Tofu ferme en dés de 2 cm","note":"","a":[["tofu",150]]},
         {"q":"120 g","nom":"Blanc de poulet émincé très fin","note":"","a":[["poulet",120]]},
-        {"q":"5 g","nom":"Algues wakamé sèches","note":"Gonfle 6-8× : 5g sec = ~40g réhydratées","a":[["wakame",5]]},
+        {"q":"5 g","nom":"Algues wakamé sèches","note":"Gonfle 6-8× : 5 g sec = ~40 g réhydratées","a":[["wakame",5]]},
         {"q":"45 g","nom":"Riz japonica sec (cuit à part)","note":"","a":[["rizblanc_cru",45]]},
         {"q":"q.s.","nom":"Oignons verts ciselés + ½ cc huile de sésame","note":"","a":[["huilesesame",2.2]]}
       ] },
@@ -309,7 +309,7 @@
         {"q":"2","nom":"Tortillas complètes (25 cm)","note":"Plus de fibres que les tortillas blanches. Réchauffer pour les rendre souples","a":[["tortilla",124]]},
         {"q":"150 g","nom":"Émincé de dinde","note":"Ou escalope de dinde coupée en lanières. La dinde est l'une des viandes les plus maigres","a":[["dinde",150]]},
         {"q":"½","nom":"Avocat mûr en tranches","note":"","a":[["avocat",70]]},
-        {"q":"2 CS","nom":"Fromage frais léger (Philadelphia Light ou St Môret 0%)","note":"","a":[["fromagefrais",30]]},
+        {"q":"2 CS","nom":"Fromage frais léger (Philadelphia Light ou St Môret 0 %)","note":"","a":[["fromagefrais",30]]},
         {"q":"q.s.","nom":"Salade feuille de chêne ou roquette","note":"","a":[]},
         {"q":"1","nom":"Tomate en rondelles fines","note":"","a":[["tomate",120]]},
         {"q":"¼","nom":"Concombre en rondelles","note":"","a":[["concombre",75]]},
@@ -318,7 +318,7 @@
     r17: { titre: "Galette de Sarrasin · Œuf · Jambon · Emmental", nonCompte: "salade + tomates cerises d'accompagnement non comptées",
       note: "La galette bretonne se fait à la <strong>billig</strong> (galettière en fonte) vers 220 °C ; à la poêle, on compense par la technique. <strong>La température est le paramètre clé :</strong> trop froide, la pâte colle ; trop chaude, les bords brûlent avant que le centre cuise. Le sarrasin est naturellement sans gluten.",
       lignes: [
-        {"q":"100 g","nom":"Farine de sarrasin (blé noir)","note":"100% sarrasin — naturellement sans gluten. Lire l'étiquette : certaines farines sont mélangées à du blé","a":[["farinesarrasin",100]]},
+        {"q":"100 g","nom":"Farine de sarrasin (blé noir)","note":"100 % sarrasin — naturellement sans gluten. Lire l'étiquette : certaines farines sont mélangées à du blé","a":[["farinesarrasin",100]]},
         {"q":"250 ml","nom":"Eau froide","note":"","a":[]},
         {"q":"1 pincée","nom":"Sel fin","note":"","a":[]},
         {"q":"2","nom":"Œufs entiers","note":"","a":[["oeuf",104]]},
@@ -337,7 +337,7 @@
         {"q":"1 cm","nom":"Gingembre frais râpé","note":"","a":[]},
         {"q":"2","nom":"Oignons verts ciselés","note":"","a":[]},
         {"q":"1 cc","nom":"Huile de sésame (finition, hors feu)","note":"","a":[["huilesesame",4.5]]},
-        {"q":"1 cs","nom":"Graines de sésame blanc","note":"","a":[["sesame",9]]},
+        {"q":"1 CS","nom":"Graines de sésame blanc","note":"","a":[["sesame",9]]},
         {"q":"1 CS","nom":"Huile neutre (wok)","note":"","a":[["huileneutre",13.5]]}
       ] },
     r19: { titre: "Pancakes Avoine · Banane · Œufs",
@@ -346,16 +346,16 @@
         {"q":"3","nom":"Œufs entiers","note":"","a":[["oeuf",156]]},
         {"q":"1","nom":"Banane très mûre (taches brunes sur peau)","note":"Plus mûre = plus sucrée naturellement (amidon converti en fructose) + plus facile à écraser. Banane ferme et verte ne donne pas le même résultat","a":[["banane",120]]},
         {"q":"60 g","nom":"Flocons d'avoine (à mixer)","note":"","a":[["avoine",60]]},
-        {"q":"1 scoop","nom":"Whey vanille ou nature (optionnel mais recommandé)","note":"30 g de whey ≈ 23 g de protéines, sans changer la texture","a":[["whey",30]]},
+        {"q":"1 dose","nom":"Whey vanille ou nature (optionnel mais recommandé)","note":"30 g de whey ≈ 23 g de protéines, sans changer la texture","a":[["whey",30]]},
         {"q":"1 cc","nom":"Cannelle moulue","note":"","a":[]},
         {"q":"½ cc","nom":"Extrait de vanille + pincée de sel","note":"","a":[]},
-        {"q":"200 g","nom":"Yaourt grec 0% (service)","note":"","a":[["grec0",200]]},
+        {"q":"200 g","nom":"Yaourt grec 0 % (service)","note":"","a":[["grec0",200]]},
         {"q":"q.s.","nom":"Fruits rouges surgelés + filet de miel","note":"","a":[["fruitsrouges",50],["miel",7]]}
       ] },
     r20: { titre: "Bowl Petit-Déjeuner Protéiné · Yaourt · Avoine · Œufs",
       note: "Un bol de petit-déjeuner à trois sources de protéines (yaourt grec, œufs, avoine). Les bêta-glucanes de l'avoine forment un gel qui ralentit la digestion. <strong>Prends un yaourt nature</strong> : les versions aromatisées contiennent souvent beaucoup de sucre ajouté.",
       lignes: [
-        {"q":"250 g","nom":"Yaourt grec nature Total 2% ou 0%","note":"Éviter les yaourts aromatisés ou sucrés : jusqu'à 15g sucre ajouté par pot","a":[["grec2",250]]},
+        {"q":"250 g","nom":"Yaourt grec nature Total 2 % ou 0 %","note":"Éviter les yaourts aromatisés ou sucrés : jusqu'à 15 g sucre ajouté par pot","a":[["grec2",250]]},
         {"q":"50 g","nom":"Flocons d'avoine","note":"","a":[["avoine",50]]},
         {"q":"2","nom":"Œufs (à la coque ou mollets — 6 min)","note":"","a":[["oeuf",104]]},
         {"q":"1","nom":"Banane mûre en rondelles","note":"","a":[["banane",120]]},
@@ -381,7 +381,7 @@
         {"q":"½","nom":"Avocat en dés + jus de citron vert","note":"","a":[["avocat",70]]},
         {"q":"50 g","nom":"Maïs + ¼ poivron rouge + coriandre fraîche","note":"","a":[["mais",50],["poivron",40]]}
       ] },
-    r23: { titre: "Cottage Cheese · Fruits Rouges · Granola Protéiné",
+    r23: { titre: "Cottage Cheese · Fruits Rouges · Granola",
       note: "Prêt en 5 minutes. Le cottage cheese est riche en <strong>caséine</strong>, une protéine digérée lentement : en collation du soir, elle augmente la synthèse protéique de la nuit (Res 2012), mais c'est surtout le total de protéines de la journée qui compte.",
       lignes: [
         {"q":"300 g","nom":"Cottage cheese","note":"Source de caséine native — Carrefour, Lidl ou MDD","a":[["cottage",300]]},
@@ -392,18 +392,18 @@
     r24: { titre: "Smash Burger Maison · Cheddar · Frites de Patate Douce",
       note: "Le burger <strong>version allégée</strong> : steak 5 %, pain complet et frites de patate douce au four (sans friture). Le goût « resto » vient de la <strong>réaction de Maillard</strong> : la croûte du smash sur poêle brûlante.",
       lignes: [
-        {"q":"180 g","nom":"Steak haché 5% MG","note":"En 2 boules écrasées fort sur poêle brûlante = croûte caramélisée","a":[["hache5",180]]},
+        {"q":"180 g","nom":"Steak haché 5 % MG","note":"En 2 boules écrasées fort sur poêle brûlante = croûte caramélisée","a":[["hache5",180]]},
         {"q":"1","nom":"Pain burger complet","note":"","a":[["painburger",70]]},
         {"q":"1 tr.","nom":"Cheddar","note":"","a":[["cheddar",20]]},
-        {"q":"200 g","nom":"Patate douce (frites au four)","note":"Bâtonnets + 1 cc huile, four 200°C 25 min","a":[["patatedouce",200],["huileolive",4.5]]},
-        {"q":"1 CS","nom":"Sauce light (yaourt 0% + moutarde + cornichon haché)","note":"","a":[["grec0",15],["moutarde",5]]},
+        {"q":"200 g","nom":"Patate douce (frites au four)","note":"Bâtonnets + 1 cc huile, four 200 °C 25 min","a":[["patatedouce",200],["huileolive",4.5]]},
+        {"q":"1 CS","nom":"Sauce light (yaourt 0 % + moutarde + cornichon haché)","note":"","a":[["grec0",15],["moutarde",5]]},
         {"q":"q.s.","nom":"Salade, tomate, oignon rouge","note":"","a":[["tomate",40]]}
       ] },
     r25: { titre: "Quinoa · Poulet Grillé · Pois Chiches Rôtis · Féta",
       note: "<strong>Trois sources de protéines</strong> : poulet, quinoa (qui contient les 9 acides aminés essentiels) et pois chiches. La féta apporte du calcium et le goût méditerranéen. Bon chaud comme froid : parfait en <strong>boîte repas</strong>.",
       lignes: [
         {"q":"160 g","nom":"Blanc de poulet grillé","note":"Herbes de Provence + huile d'olive","a":[["poulet",160],["huileolive",13.5]]},
-        {"q":"70 g","nom":"Quinoa sec → 210g cuit","note":"","a":[["quinoa",70]]},
+        {"q":"70 g","nom":"Quinoa sec → 210 g cuit","note":"","a":[["quinoa",70]]},
         {"q":"100 g","nom":"Pois chiches en boîte","note":"Poêle 3 min + sel + cumin = croustillants","a":[["poischiche",100]]},
         {"q":"40 g","nom":"Féta émiettée","note":"","a":[["feta",40]]},
         {"q":"q.s.","nom":"Épinards + tomates cerises + vinaigrette citron-huile d'olive","note":"","a":[["epinard",40],["tomatecerise",60]]}
@@ -430,7 +430,7 @@
     r28: { titre: "Buddha Bowl · Tofu Croustillant · Patate Douce · Tahini",
       note: "Un des repas <strong>végétariens</strong> de la sélection (avec les n° 37, 45 et 48) : <span data-rv=\"p\"></span> g de protéines, à compléter d'un yaourt grec ou d'une whey si tu vises ta cible. Trois textures (croustillant, fondant, croquant) dans une seule assiette.",
       lignes: [
-        {"q":"200 g","nom":"Tofu ferme pressé","note":"Cubes marinés soja + ail, four 200°C 20 min","a":[["tofu",200]]},
+        {"q":"200 g","nom":"Tofu ferme pressé","note":"Cubes marinés soja + ail, four 200 °C 20 min","a":[["tofu",200]]},
         {"q":"200 g","nom":"Patate douce","note":"Cumin + paprika, même plaque que le tofu","a":[["patatedouce",200]]},
         {"q":"100 g","nom":"Pois chiches","note":"Sel + huile, 15 min au four","a":[["poischiche",100],["huileolive",4.5]]},
         {"q":"q.s.","nom":"Grosse poignée d'épinards + tomates cerises","note":"","a":[["epinard",50],["tomatecerise",60]]},
@@ -441,7 +441,7 @@
       note: "Le <strong>marinage au yaourt</strong> attendrit la viande grâce à son acidité — résultat digne d'un restaurant indien. Prépare-en double le dimanche : le lendemain, les épices ont infusé toute la nuit.",
       lignes: [
         {"q":"200 g","nom":"Blanc de poulet en morceaux","note":"","a":[["poulet",200]]},
-        {"q":"150 g","nom":"Marinade : yaourt grec + garam masala + curcuma + cumin + ail + gingembre","note":"4h minimum, idéalement toute la nuit","a":[["grec2",150],["ail",8]]},
+        {"q":"150 g","nom":"Marinade : yaourt grec + garam masala + curcuma + cumin + ail + gingembre","note":"4 h minimum, idéalement toute la nuit","a":[["grec2",150],["ail",8]]},
         {"q":"400 g","nom":"Sauce : tomates pelées + 1 oignon + 2 gousses d'ail","note":"","a":[["tomatepelee",300],["oignon",100]]},
         {"q":"100 ml","nom":"Lait de coco léger + 2 CS crème","note":"Onctuosité finale","a":[["coco14",100],["creme30",30]]},
         {"q":"Épices","nom":"Garam masala + coriandre moulue + paprika doux","note":"","a":[]},
@@ -471,7 +471,7 @@
     r32: { titre: "Bibimbap Bœuf · Riz · Légumes · Œuf", nonCompte: "gochujang (~15 g, ≈ 30 kcal) non compté",
       note: "Le plat coréen complet : protéines, riz et 4 légumes dans un bol. Le gochujang (pâte de piment fermentée) apporte l'umami ; il n'est pas compté dans les calories (environ 30 kcal). Dispose les légumes par couleur avant de mélanger — c'est l'esprit du bibimbap.",
       lignes: [
-        {"q":"150 g","nom":"Bœuf haché 5% MG","note":"","a":[["hache5",150]]},
+        {"q":"150 g","nom":"Bœuf haché 5 % MG","note":"","a":[["hache5",150]]},
         {"q":"60 g","nom":"Riz sec → cuit","note":"","a":[["rizblanc_cru",60]]},
         {"q":"1","nom":"Œuf (au plat, jaune coulant)","note":"","a":[["oeuf",52]]},
         {"q":"300 g","nom":"Légumes : carotte + épinards + champignons + courgette","note":"","a":[["carotte",75],["epinard",75],["champignon",75],["courgette",75]]},
@@ -482,7 +482,7 @@
       lignes: [
         {"q":"180 g","nom":"Blanc de poulet","note":"Mariné dans le yaourt + épices : ça l'attendrit et le parfume","a":[["poulet",180]]},
         {"q":"60 g","nom":"Riz basmati sec","note":"","a":[["basmati_cru",60]]},
-        {"q":"80 g","nom":"Yaourt grec 0% (sauce + ail + citron)","note":"","a":[["grec0",80]]},
+        {"q":"80 g","nom":"Yaourt grec 0 % (sauce + ail + citron)","note":"","a":[["grec0",80]]},
         {"q":"1 CS","nom":"Épices shawarma (cumin, paprika, coriandre, curcuma)","note":"","a":[]},
         {"q":"1 cc","nom":"Huile d'olive","note":"","a":[["huileolive",4.5]]},
         {"q":"q.s.","nom":"Tomate, concombre, oignon rouge, persil, pickles","note":"","a":[["tomate",80],["concombre",80],["oignon",30]]}
@@ -499,9 +499,9 @@
     r35: { titre: "Chili Con Carne · Bœuf · Haricots Rouges · Riz",
       note: "Un grand volume, très rassasiant : bœuf (fer héminique) et haricots rouges (fibres, protéines végétales). À préparer en grande quantité le dimanche : il s'améliore en réchauffant.",
       lignes: [
-        {"q":"200 g","nom":"Bœuf haché 5% MG","note":"","a":[["hache5",200]]},
+        {"q":"200 g","nom":"Bœuf haché 5 % MG","note":"","a":[["hache5",200]]},
         {"q":"1 boîte","nom":"Haricots rouges (égouttés)","note":"","a":[["haricotrouge",250]]},
-        {"q":"400 g","nom":"Tomates pelées + 50g maïs","note":"","a":[["tomatepelee",400],["mais",50]]},
+        {"q":"400 g","nom":"Tomates pelées + 50 g maïs","note":"","a":[["tomatepelee",400],["mais",50]]},
         {"q":"1","nom":"Oignon + ½ poivron + 2 gousses d'ail","note":"","a":[["oignon",110],["poivron",80],["ail",8]]},
         {"q":"épices","nom":"Cumin + paprika fumé + piment + origan","note":"","a":[]},
         {"q":"45 g","nom":"Riz basmati sec","note":"","a":[["basmati_cru",45]]}
@@ -512,7 +512,7 @@
         {"q":"180 g","nom":"Blanc de poulet (en aiguillettes)","note":"","a":[["poulet",180]]},
         {"q":"150 g","nom":"Champignons de Paris","note":"","a":[["champignon",150]]},
         {"q":"200 g","nom":"Brocoli (en bouquets)","note":"","a":[["brocoli",200]]},
-        {"q":"100 g","nom":"Skyr / fromage blanc 0%","note":"Hors du feu pour la sauce, sinon il tranche","a":[["skyr",100]]},
+        {"q":"100 g","nom":"Skyr / fromage blanc 0 %","note":"Hors du feu pour la sauce, sinon il tranche","a":[["skyr",100]]},
         {"q":"1 cc","nom":"Huile d'olive + 1 cc moutarde + ail","note":"","a":[["huileolive",4.5],["moutarde",5]]},
         {"q":"q.s.","nom":"Oignon, bouillon de volaille, persil, poivre","note":"","a":[["oignon",50],["bouillon",100]]}
       ] },
@@ -529,7 +529,7 @@
       note: "Express (15 min) et très protéiné à partir de placard. L'eau de cuisson amidonnée fait une sauce qui nappe sans crème. Le citron casse le côté « boîte » du thon.",
       lignes: [
         {"q":"100 g","nom":"Pâtes complètes sèches","note":"","a":[["patescompletes",100]]},
-        {"q":"2 boîtes","nom":"Thon naturel (200g égoutté)","note":"","a":[["thon",200]]},
+        {"q":"2 boîtes","nom":"Thon naturel (200 g égoutté)","note":"","a":[["thon",200]]},
         {"q":"1","nom":"Citron (zeste + jus) + 2 gousses d'ail","note":"","a":[["citron",40],["ail",8]]},
         {"q":"1 CS","nom":"Huile d'olive + persil","note":"","a":[["huileolive",13.5]]},
         {"q":"20 g","nom":"Parmesan râpé","note":"","a":[["parmesan",20]]}
@@ -538,7 +538,7 @@
       note: "Petit-déjeuner costaud à <strong>1,45 €</strong>, avec les bêta-glucanes de l'avoine pour la satiété. <strong>Ajoute la whey hors du feu</strong> : elle grumelle à la chaleur (sa valeur nutritive, elle, ne change pas). Goût « bowl cake ».",
       lignes: [
         {"q":"60 g","nom":"Flocons d'avoine","note":"","a":[["avoine",60]]},
-        {"q":"1 scoop","nom":"Whey chocolat","note":"","a":[["whey",30],["cacao",3]]},
+        {"q":"1 dose","nom":"Whey chocolat","note":"","a":[["whey",30],["cacao",3]]},
         {"q":"1","nom":"Banane","note":"","a":[["banane",120]]},
         {"q":"200 ml","nom":"Lait demi-écrémé + 1 cc cacao","note":"","a":[["lait",206]]},
         {"q":"10 g","nom":"Beurre de cacahuète","note":"","a":[["beurrecacahuete",10]]}
@@ -628,7 +628,7 @@
       note: "Petit-déjeuner gourmand pour 2,05 €. La whey vanille sucre la pâte (pas besoin de sucre ajouté). Feu moyen impératif : trop chaud, la whey brûle.",
       lignes: [
         {"q":"60 g","nom":"Flocons d'avoine (mixés en farine)","note":"","a":[["avoine",60]]},
-        {"q":"1 scoop","nom":"Whey vanille","note":"","a":[["whey",30]]},
+        {"q":"1 dose","nom":"Whey vanille","note":"","a":[["whey",30]]},
         {"q":"2","nom":"Œufs + 1 banane écrasée","note":"","a":[["oeuf",104],["banane",120]]},
         {"q":"60 g","nom":"Myrtilles + filet de lait","note":"","a":[["myrtille",60],["lait",30]]}
       ] },

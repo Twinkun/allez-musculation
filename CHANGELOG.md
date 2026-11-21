@@ -1,5 +1,27 @@
 # Journal des changements — ALLEZ
 
+## Relecture du texte (21/11/2026, branche `wording-final`)
+
+Relecture de tout le texte affiché (16 pages avec le profil réel, 50 recettes dépliées, 29 fiches), puis double vérification dans les sources.
+
+### Erreurs corrigées
+- Fautes : « ciselés », « dorent » (recettes 8 et 17), « les détails techniques » (recette 20), « s'ils avancent » (2 fiches de curl), « Séances au total » (Séance), « pt » au singulier dans le tracker (code + fichier privé).
+- Recettes : riz tiède (et non froid) pour le chirashi ; galette à 2 œufs comme dans les ingrédients ; repos du poulet de 3 à 5 min (recette 6) ; durées du pad thaï et du tikka avec le trempage et la marinade.
+- Historique des mesures : virgule décimale et espace avant « : ».
+- Bloc 1 : « RIR 3 partout (face pull : 2-3) » ; bloc 3 : même charge et plus de répétitions aux haltères quand le palier est trop grand ; programme imprimable : double progression valable dans tous les blocs.
+- Tour de taille : plus de « taille stable » qui contredit l'objectif de −1,5 cm (Nutrition, Projection, fichier privé).
+- Respiration 90/90 ajoutée à la routine du soir (Posture), comme indiqué dans son dosage.
+- Analyse : « tour de taille 85 cm », « fichier privé » ; fichier privé : « antagonistes des pectoraux ».
+- Hygiène de vie : noradrénaline +530 % (Šrámek 2000), moment de la caféine affiché.
+
+### Harmonisation
+- Eau de la créatine : « 0,5 à 1 kg » partout ; deltoïde « latéral » partout ; poussette revers « bas, de préférence long » (ping-pong).
+- Typographie : espace avant %, unités et « n° » ; « s » au lieu de « sec » ; guillemets « » ; « non négociable », « quelques pour cent », « jours de repos » ; titres de sections à la française (majuscule au premier mot seulement) ; anglicismes des fiches (« série », « prise neutre », « court-circuite »).
+- `data/recettes.js` régénéré : passe typographique ajoutée à `_prive/gen/gen_recettes_js.js` (titre « Cottage Cheese · Fruits Rouges · Granola », « 1 dose » de whey).
+
+### Vérifié
+- 81 tests Node ; `phase6.js` 21/21 ; `etats.js` et `rogne.js` : mêmes constats qu'avant la relecture (cible de 14 px dans la modale Séance rapide, 17 éléments rognés sur le tableau de bord), aucun nouveau.
+
 ## Rendu final : relecture complète, cohérence et mobile (branche `rendu-final`)
 
 Relecture de tout le projet : données, texte affiché des 16 pages avec le profil réel, plan du jour, 50 recettes, notes privées. Contrôles étendus à tous les états (jour de séance, mode focus, historique, fiches et fenêtres ouvertes, contenu privé affiché).

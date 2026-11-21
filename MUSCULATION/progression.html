@@ -424,7 +424,7 @@ button[data-bloc="b1"] { color: #0b1020 !important; }
 <!-- HERO -->
 <div class="hero">
   <div class="hero-content">
-    <div class="hero-badge"><span></span>Suivi de Transformation</div>
+    <div class="hero-badge"><span></span>Suivi de transformation</div>
     <h1>SUIS<br><em>TA</em><br>PROGRESSION</h1>
     <p>Tableau de bord complet pour suivre ta transformation semaine par semaine. Graphiques, mensurations, progression en force et système de motivation.</p>
     <div class="hero-stats">
@@ -451,7 +451,7 @@ button[data-bloc="b1"] { color: #0b1020 !important; }
 <!-- SECTION 1 : DASHBOARD -->
 <div class="section">
   <div class="section-label">Tableau de bord</div>
-  <div class="section-title">Tes Métriques Actuelles</div>
+  <div class="section-title">Tes métriques actuelles</div>
   <div class="section-sub">Point de départ de ta transformation. Chaque mesure sera réévaluée toutes les 4 semaines.</div>
   <div id="startCard" style="margin-bottom:24px"></div>
 
@@ -519,12 +519,12 @@ button[data-bloc="b1"] { color: #0b1020 !important; }
 <!-- SECTION 2 : GRAPHIQUES -->
 <div class="section">
   <div class="section-label">Évolution</div>
-  <div class="section-title">Graphiques de Progression</div>
+  <div class="section-title">Graphiques de progression</div>
   <div class="section-sub">Courbes projetées sur 12 mois (prise de masse lente : <span data-az="nutrition.train.kcal|int"></span> kcal les jours de muscu, <span data-az="nutrition.pingpong.kcal|int"></span> les jours de ping-pong, <span data-az="nutrition.rest.kcal|int"></span> au repos). Tes mesures réelles s'affichent à leur date, par rapport à ton jour J.</div>
 
   <div class="chart-grid reveal">
     <div class="chart-card full">
-      <div class="chart-title">Évolution du Poids & Masse Maigre (12 mois)</div>
+      <div class="chart-title">Évolution du poids & de la masse maigre (12 mois)</div>
       <div class="chart-subtitle">Courbe = projection · Points remplis = tes mesures réelles (saisis dans le tracker ci-dessous)</div>
       <canvas id="weightChart" height="220"></canvas>
       <div class="chart-legend">
@@ -535,7 +535,7 @@ button[data-bloc="b1"] { color: #0b1020 !important; }
     </div>
 
     <div class="chart-card">
-      <div class="chart-title">Masse Grasse (%)</div>
+      <div class="chart-title">Masse grasse (%)</div>
       <div class="chart-subtitle">Courbe = projection · Points remplis = tes mesures réelles</div>
       <canvas id="bfChart" height="200"></canvas>
       <div class="chart-legend">
@@ -545,7 +545,7 @@ button[data-bloc="b1"] { color: #0b1020 !important; }
     </div>
 
     <div class="chart-card">
-      <div class="chart-title">Tour de Taille (cm)</div>
+      <div class="chart-title">Tour de taille (cm)</div>
       <div class="chart-subtitle">Courbe = projection · Points remplis = tes mesures réelles</div>
       <canvas id="waistChart" height="200"></canvas>
       <div class="chart-legend">
@@ -561,7 +561,7 @@ button[data-bloc="b1"] { color: #0b1020 !important; }
 <!-- SECTION 3 : BLOCS PROGRAMME -->
 <div class="section">
   <div class="section-label">Programme</div>
-  <div class="section-title">Timeline par Bloc</div>
+  <div class="section-title">Calendrier par bloc</div>
   <div class="section-sub">Cycles de 13 semaines : 3 blocs de 4 semaines + 1 semaine de deload, répétés 4 fois dans l'année. Les exercices et fourchettes de reps restent les mêmes (voir Programme) — c'est l'effort (RIR) et la charge qui évoluent.</div>
 
   <div class="bloc-timeline reveal" tabindex="0" role="region" aria-label="Blocs du cycle (défilement horizontal)">
@@ -607,7 +607,7 @@ button[data-bloc="b1"] { color: #0b1020 !important; }
 <!-- SECTION 4 : PROGRESSION FORCE -->
 <div class="section">
   <div class="section-label">Force</div>
-  <div class="section-title">Progression par Exercice</div>
+  <div class="section-title">Progression par exercice</div>
   <div class="section-sub">Charges cibles pour chaque bloc. La progression de force est le meilleur indicateur de croissance musculaire sur le long terme.</div>
 
   <div class="strength-selector" id="strFilter">
@@ -626,7 +626,7 @@ button[data-bloc="b1"] { color: #0b1020 !important; }
 <!-- SECTION 5 : SIMULATION -->
 <div class="section">
   <div class="section-label">Simulation</div>
-  <div class="section-title">Transformation Mois par Mois</div>
+  <div class="section-title">Transformation mois par mois</div>
   <div class="section-sub">Projection réaliste en prise de masse lente (<span data-az="nutrition.train.delta|+int"></span> kcal les jours de muscu, <span data-az="nutrition.pingpong.delta|+int"></span> les jours de ping-pong, <span data-az="nutrition.rest.delta|+int"></span> au repos, par rapport à la dépense du jour → moyenne <span data-az="nutrition.ecartMoyen|+int"></span> kcal/j, calculés depuis ton profil) : le poids monte d'environ 0,25 kg par mois, surtout en masse maigre, et le gras baisse un peu. Valeurs de fin de mois.</div>
 
   <div class="sim-grid" id="simGrid"></div>
@@ -636,8 +636,8 @@ button[data-bloc="b1"] { color: #0b1020 !important; }
 
 <!-- SECTION 6 : TRACKER MENSURATIONS -->
 <div class="section" id="tracker">
-  <div class="section-label">Suivi Personnel</div>
-  <div class="section-title">Enregistre Tes Mesures</div>
+  <div class="section-label">Suivi personnel</div>
+  <div class="section-title">Enregistre tes mesures</div>
   <div class="section-sub">Saisis tes mensurations chaque mois pour suivre ta transformation réelle. Données sauvegardées dans ton navigateur.</div>
 
   <div class="tracker-layout reveal">
@@ -650,7 +650,7 @@ button[data-bloc="b1"] { color: #0b1020 !important; }
           <input type="number" inputmode="decimal" id="in-weight" step="0.1" placeholder="kg">
         </div>
         <div class="input-group">
-          <label>% Masse Grasse</label>
+          <label>% de masse grasse</label>
           <input type="number" inputmode="decimal" id="in-bf" step="0.1" placeholder="%">
         </div>
         <div class="input-group">
@@ -700,7 +700,7 @@ button[data-bloc="b1"] { color: #0b1020 !important; }
 <!-- SECTION 7 : ACHIEVEMENTS -->
 <div class="section">
   <div class="section-label">Récompenses</div>
-  <div class="section-title">Badges & Objectifs</div>
+  <div class="section-title">Badges & objectifs</div>
   <div class="section-sub">Débloque des badges en atteignant tes objectifs de progression. Chaque étape compte.</div>
 
   <div class="achievements-grid reveal" id="achievementsGrid"></div>
@@ -711,8 +711,8 @@ button[data-bloc="b1"] { color: #0b1020 !important; }
 <!-- SECTION 8 : MOTIVATION STREAK -->
 <div class="section">
   <div class="section-label">Motivation</div>
-  <div class="section-title">Ta Série d'Entraînement</div>
-  <div class="section-sub">Les séances de l’onglet Séance et du tableau de bord sont comptées automatiquement. Tu peux aussi cocher un jour à la main. La régularité est le facteur n°1.</div>
+  <div class="section-title">Ta série d'entraînement</div>
+  <div class="section-sub">Les séances de l’onglet Séance et du tableau de bord sont comptées automatiquement. Tu peux aussi cocher un jour à la main. La régularité est le facteur n° 1.</div>
 
   <div class="streak-block reveal">
     <div class="streak-left">
@@ -792,7 +792,7 @@ const SIM_FOCUS = [
   'Les charges continuent de monter chaque semaine. Premiers vêtements un peu plus tendus aux épaules.',
   'Fin du cycle 1 + deload. Bilan photos M3 : différence visible côte à côte, surtout épaules et bras.',
   'Cycle 2 : charges ~5 % au-dessus du cycle 1. La taille commence à baisser au mètre ruban.',
-  'Le deltoïde médian se dessine sous bonne lumière. Tractions au poids du corps possibles (quelques reps).',
+  'Le deltoïde latéral se dessine sous bonne lumière. Tractions au poids du corps possibles (quelques reps).',
   'Mi-parcours : jusqu\'à ~' + _f(_PJ.lean[6] - _G.lean0, '+n') + ' kg de masse maigre, ~' + _f(_fat(6), '+n') + ' kg de gras. Différence nette sur photos M0 / M6.',
   'Progression plus lente qu\'au début (normal). Régularité > intensité : c\'est là que beaucoup abandonnent.',
   'Haut du corps nettement plus dense : les pectoraux hauts habillent le haut du torse.',
@@ -1186,20 +1186,21 @@ function renderHistory() {
     list.innerHTML = '<div class="history-empty">Aucune mesure enregistrée.<br>Commence par entrer tes données de départ.</div>';
     return;
   }
+  const fr = v => String(v).replace('.', ',');
   list.innerHTML = [...data].reverse().map((entry, i) => `
     <div class="history-entry">
       <button class="tracker-delete" data-action="deleteMeasure" data-args="${data.length - 1 - i}" title="Supprimer" aria-label="Supprimer cette mesure">×</button>
       <div class="history-date">${entry.date}</div>
       <div class="history-vals">
-        ${entry.weight ? `<span class="history-val-chip">⚖️ ${entry.weight} kg</span>` : ''}
-        ${entry.bf ? `<span class="history-val-chip">📊 ${entry.bf} % MG</span>` : ''}
-        ${entry.waist ? `<span class="history-val-chip">📏 T. taille: ${entry.waist} cm</span>` : ''}
-        ${entry.shouldersWidth ? `<span class="history-val-chip">↔️ Largeur épaules: ${entry.shouldersWidth} cm</span>` : ''}
-        ${entry.shoulders ? `<span class="history-val-chip">💪 Tour d'épaules: ${entry.shoulders} cm</span>` : ''}
-        ${entry.chest ? `<span class="history-val-chip">Poitrine: ${entry.chest} cm</span>` : ''}
-        ${entry.bicep ? `<span class="history-val-chip">Biceps: ${entry.bicep} cm</span>` : ''}
-        ${entry.thigh ? `<span class="history-val-chip">Cuisse: ${entry.thigh} cm</span>` : ''}
-        ${entry.hips ? `<span class="history-val-chip">Hanches: ${entry.hips} cm</span>` : ''}
+        ${entry.weight ? `<span class="history-val-chip">⚖️ ${fr(entry.weight)} kg</span>` : ''}
+        ${entry.bf ? `<span class="history-val-chip">📊 ${fr(entry.bf)} % MG</span>` : ''}
+        ${entry.waist ? `<span class="history-val-chip">📏 T. taille : ${fr(entry.waist)} cm</span>` : ''}
+        ${entry.shouldersWidth ? `<span class="history-val-chip">↔️ Largeur d'épaules : ${fr(entry.shouldersWidth)} cm</span>` : ''}
+        ${entry.shoulders ? `<span class="history-val-chip">💪 Tour d'épaules : ${fr(entry.shoulders)} cm</span>` : ''}
+        ${entry.chest ? `<span class="history-val-chip">Poitrine : ${fr(entry.chest)} cm</span>` : ''}
+        ${entry.bicep ? `<span class="history-val-chip">Biceps : ${fr(entry.bicep)} cm</span>` : ''}
+        ${entry.thigh ? `<span class="history-val-chip">Cuisse : ${fr(entry.thigh)} cm</span>` : ''}
+        ${entry.hips ? `<span class="history-val-chip">Hanches : ${fr(entry.hips)} cm</span>` : ''}
       </div>
     </div>
   `).join('');

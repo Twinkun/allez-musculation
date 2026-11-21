@@ -662,7 +662,7 @@ function renderStats() {
   });
   var volStr = allKg >= 1000 ? (allKg/1000).toFixed(1).replace('.',',')+' t' : Math.round(allKg)+' kg';
   document.getElementById('heroStats').innerHTML =
-    stat(total, 'Séances total') + stat(month, 'Ce mois') + stat(volStr, 'Volume total') +
+    stat(total, 'Séances au total') + stat(month, 'Ce mois') + stat(volStr, 'Volume total') +
     stat(actSess.name, isActive() ? "Aujourd'hui" : 'Prochaine');
 }
 function stat(v,l){ return '<div class="hero-stat"><div class="hstat-v">'+v+'</div><div class="hstat-l">'+l+'</div></div>'; }
