@@ -14,13 +14,13 @@
   var BLOCKS = {
     B1: { code: 'B1', name: 'Apprentissage', weeks: '1 à 4', rirC: '3', rirI: '3', load: 1,
       sets: function (n) { return n >= 3 ? n - 1 : n; },
-      desc: 'Charges légères, technique parfaite, haut de la fourchette de reps. RIR 3 partout. Volume réduit (environ 70 % des séries) le temps que le corps s\'adapte.' },
+      desc: 'Charges légères, technique parfaite, haut de la fourchette de reps. RIR 3 partout (face pull : 2-3). Volume réduit (environ 70 % des séries) le temps que le corps s\'adapte.' },
     B2: { code: 'B2', name: 'Progression', weeks: '5 à 8', rirC: '2', rirI: '2', load: 1,
       sets: function (n) { return n; },
       desc: 'Double progression : quand toutes les séries atteignent le haut de la fourchette, +1 palier de charge. RIR 2.' },
     B3: { code: 'B3', name: 'Intensification', weeks: '9 à 12', rirC: '2', rirI: '1', load: 1,
       sets: function (n) { return n; },
-      desc: 'Charges les plus lourdes du cycle, bas de fourchette accepté. RIR 2 sur les polyarticulaires, 1 sur les isolations. Jamais d\'échec sur les développés.' },
+      desc: 'Charges les plus lourdes du cycle, bas de fourchette accepté (aux haltères, si le palier suivant est trop grand : même charge, plus de répétitions). RIR 2 sur les polyarticulaires, 1 sur les isolations. Jamais d\'échec sur les développés.' },
     DL: { code: 'DL', name: 'Deload', weeks: '13', rirC: '4+', rirI: '4+', load: 0.6,
       sets: function (n) { return Math.max(2, Math.ceil(n / 2)); },
       desc: 'Moitié des séries, charges −40 %, RIR 4+. Samedi : V-Shape allégé ou repos. Le corps assimile le cycle.' }
@@ -28,7 +28,7 @@
 
   // ── GROUPES MUSCULAIRES (pour le calcul du volume) ────────────────
   var MUSCLES = {
-    'pectoraux': 'Pectoraux', 'delt-ant': 'Deltoïde antérieur', 'delt-med': 'Deltoïde médial', 'delt-post': 'Deltoïde postérieur',
+    'pectoraux': 'Pectoraux', 'delt-ant': 'Deltoïde antérieur', 'delt-med': 'Deltoïde latéral', 'delt-post': 'Deltoïde postérieur',
     'dorsal': 'Grand dorsal', 'haut-dos': 'Haut du dos', 'biceps': 'Biceps', 'triceps': 'Triceps', 'core': 'Core'
   };
 
@@ -44,7 +44,7 @@
       cue: 'Banc à 30° · coudes à 45-60° du buste · pectoraux hauts',
       lombaires: 'sur', consigne: 'Dos en contact complet avec le banc, pieds à plat.', subs: ['dev-incline-machine'], aliases: ['Développé incliné haltères'],
       charges: { unit: 'kg/main', b1: [14, 12], b2: [16, 12], b3: [18, 10], an1: 22 } },
-    'elev-lat': { fiche: 2, name: 'Élévations latérales', short: 'Élévations', muscle: 'Deltoïde médial', type: 'i', tempo: '3-0-2-1', direct: ['delt-med'], indirect: [],
+    'elev-lat': { fiche: 2, name: 'Élévations latérales', short: 'Élévations', muscle: 'Deltoïde latéral', type: 'i', tempo: '3-0-2-1', direct: ['delt-med'], indirect: [],
       cue: 'Haltères légers · pas d\'élan · monter à l\'horizontale',
       lombaires: 'sur', consigne: 'Debout, abdos engagés, aucun élan du buste.', subs: ['elev-lat-cable'], aliases: ['Élévations latérales haltères'],
       charges: { unit: 'kg', b1: [5, 15], b2: [6, 14], b3: [7, 12], an1: '9-10' } },
@@ -87,7 +87,7 @@
       cue: 'Rotation lente des paumes · dos collé au dossier',
       lombaires: 'prudence', consigne: 'Charge au-dessus de la tête : dossier indispensable, côtes basses, pas de cambrure.', subs: ['dev-militaire', 'dev-epaules-machine'], aliases: [],
       charges: { unit: 'kg/main', b1: [10, 12], b2: [12, 10], b3: [12, 12], an1: 16 } },
-    'elev-lat-cable': { fiche: 27, name: 'Élévations latérales câble', short: 'Élévations câble', muscle: 'Deltoïde médial', type: 'i', tempo: '3-0-2-1', direct: ['delt-med'], indirect: [],
+    'elev-lat-cable': { fiche: 27, name: 'Élévations latérales câble', short: 'Élévations câble', muscle: 'Deltoïde latéral', type: 'i', tempo: '3-0-2-1', direct: ['delt-med'], indirect: [],
       cue: 'Poulie basse · tension constante · un côté puis l\'autre',
       lombaires: 'sur', consigne: 'Buste droit, abdos gainés, pas de balancier.', subs: ['elev-lat'], aliases: ['Élévations câble'] },
     'tractions': { fiche: 15, name: 'Tractions / tirage vertical', short: 'Tractions', muscle: 'Grand dorsal', type: 'c', tempo: '3-0-2-1', direct: ['dorsal'], indirect: ['biceps', 'haut-dos', 'delt-post'],

@@ -317,7 +317,7 @@ button[data-f] { color: #0b1020 !important; }
 <main id="contenu">
 
 <header class="hero">
-  <div class="hero-tag">📚 Guide Pédagogique Complet</div>
+  <div class="hero-tag">📚 Guide pédagogique complet</div>
   <h1>LES <span><span id="nbTitre"></span> FICHES</span><br>D'EXERCICES</h1>
   <p>Technique parfaite, muscles ciblés, erreurs à éviter — tout ce qu'un débutant doit savoir pour progresser sans se blesser. Le filtre « Mon programme » garde les exercices de tes séances et de l'échauffement ; les autres fiches sont des variantes ou des exercices écartés. Les séries affichées sont celles du programme complet (blocs 2 et 3) : le carnet de séance donne le nombre exact de la semaine.</p>
   <div class="hero-stats">
@@ -373,7 +373,7 @@ const EX = ALLEZ.FICHES.map(f => {
   const d = sids.length ? item(sids[0]) : (e.defaut || {});
   return Object.assign({}, f, {
     sets: d.sets > 1 ? d.sets + ' × ' + d.reps.replace(/ \(.*\)$/, '') : (d.reps || '—'),
-    rest: d.rest ? d.rest + ' sec' : '—', tempo: e.tempo,
+    rest: d.rest ? d.rest + ' s' : '—', tempo: e.tempo,
     prog: sids.map(sid => P.SESSIONS[sid].label.slice(0, 3) + ' · ' + P.prescription(item(sid), 'B2')),
     order: sids.length ? P.ORDER.indexOf(sids[0]) : -1,
     warm: P.WARMUP.etapes.some(x => x.ex === f.key),
@@ -503,18 +503,18 @@ document.getElementById('pgrid').innerHTML=PROG.map(p=>`<div class="pm"><div cla
 
 // ─── BADGES ──────────────────────────────────────────────────────────────────
 const BDGS=[
-  {icon:"🥇",name:"Première Séance",desc:"1re séance enregistrée",k:1},
-  {icon:"🔥",name:"Trois Séances",desc:"3 séances complétées",k:3},
-  {icon:"💪",name:"10 Séances",desc:"10 séances complétées",k:10},
-  {icon:"📈",name:"1er Record",desc:"Une charge battue sur un exercice",k:-1},
-  {icon:"🏋️",name:"Mois 1 Complet",desc:"12 séances complétées",k:12},
+  {icon:"🥇",name:"Première séance",desc:"1re séance enregistrée",k:1},
+  {icon:"🔥",name:"Trois séances",desc:"3 séances complétées",k:3},
+  {icon:"💪",name:"10 séances",desc:"10 séances complétées",k:10},
+  {icon:"📈",name:"1er record",desc:"Une charge battue sur un exercice",k:-1},
+  {icon:"🏋️",name:"Mois 1 complet",desc:"12 séances complétées",k:12},
   {icon:"⚖️",name:"Constance",desc:"30 séances complétées",k:30},
-  {icon:"🦁",name:"Cycle 2 Lancé",desc:"39 séances (13 semaines)",k:39},
-  {icon:"🎯",name:"50 Séances",desc:"50 séances complétées",k:50},
-  {icon:"🌟",name:"60 Séances",desc:"60 séances complétées",k:60},
-  {icon:"💎",name:"6 Mois Réguliers",desc:"78 séances complétées",k:78},
-  {icon:"🚀",name:"1 An de Discipline",desc:"144 séances (11 séances sur 12)",k:144},
-  {icon:"🏆",name:"Programme Maîtrisé",desc:"156 séances — année parfaite",k:156}
+  {icon:"🦁",name:"Cycle 2 lancé",desc:"39 séances (13 semaines)",k:39},
+  {icon:"🎯",name:"50 séances",desc:"50 séances complétées",k:50},
+  {icon:"🌟",name:"60 séances",desc:"60 séances complétées",k:60},
+  {icon:"💎",name:"6 mois réguliers",desc:"78 séances complétées",k:78},
+  {icon:"🚀",name:"1 an de discipline",desc:"144 séances (92 % des séances prévues)",k:144},
+  {icon:"🏆",name:"Programme maîtrisé",desc:"156 séances — année parfaite",k:156}
 ];
 // Séances de musculation du journal unique (core.js) — le ping-pong ne compte pas
 const allSess=ALLEZ.sessions('muscu');

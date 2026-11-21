@@ -96,7 +96,7 @@
   var START_FIELDS = {
     weight: ['Poids de départ', 35, 200, 'kg', true], bf: ['Masse grasse de départ', 4, 50, '%', true],
     waist: ['Tour de taille', 50, 160, 'cm', true], chest: ['Tour de poitrine', 60, 160, 'cm', true],
-    biceps: ['Biceps contracté', 20, 60, 'cm', true], shoulders: ['Largeur d\'épaules (bideltoïde)', 30, 65, 'cm', true],
+    biceps: ['Biceps contracté', 20, 60, 'cm', true], shoulders: ['Largeur d\'épaules, bideltoïde', 30, 65, 'cm', true],
     shouldersCirc: ['Tour d\'épaules (facultatif)', 80, 170, 'cm', false]
   };
   function validateProfile(p) {

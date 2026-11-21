@@ -372,7 +372,7 @@ a[href$="exercices.html#ex7"] { color: #8a5800 !important; }
       <div style="margin-top:4px"><b>${pr.age} ans · ${pr.height} cm · ${f(G.weight0, 'n')} kg · ${f(G.bf0, 'n')} % MG${pr.exemple ? ' (profil d\'exemple)' : ''}</b></div>
     </div>
   </div>
-  <div class="sh">Mon Profil &amp; Contexte</div>
+  <div class="sh">Mon profil &amp; contexte</div>
   <div class="grid-2" style="margin-bottom:14px">
     <div class="card"><h2>Mensurations de départ</h2>
       ${row('Poids', f(G.weight0, 'n') + ' kg')}${row('Taille', pr.height + ' cm')}${row('Masse grasse', f(G.bf0, 'n') + ' % (' + f(G.fat0, '1') + ' kg)')}${row('Masse maigre', f(G.lean0, '1') + ' kg')}${row('Largeur d\'épaules', f(G.shoulders0, 'n') + ' cm')}${row('Tour de taille', f(G.waist0, 'n') + ' cm')}
@@ -383,9 +383,9 @@ a[href$="exercices.html#ex7"] { color: #8a5800 !important; }
       ${row('Stratégie', 'Prise de masse lente', 'gold')}${row('BMR (Mifflin-St Jeor)', int(N.bmr) + ' kcal')}${row('Dépense moyenne (×' + f(N.activite, '2') + ')', int(N.tdee) + ' kcal')}${row('Split', P.ORDER.map(sid => P.SESSIONS[sid].name.charAt(0) + P.SESSIONS[sid].name.slice(1).toLowerCase()).join(' / '))}
     </div>
   </div>
-  <div class="sh">Calendrier Hebdomadaire</div>
+  <div class="sh">Calendrier hebdomadaire</div>
   <div class="week">${jours}</div>
-  <div class="sh">Objectifs à 12 Mois</div>
+  <div class="sh">Objectifs à 12 mois</div>
   <div class="grid-4">
     ${obj('Poids', f(G.weight0, 'n') + ' kg', '~' + f(G.weight, 'n') + ' kg')}
     ${obj('Masse maigre', f(G.lean0, '1') + ' kg', f(G.leanLow, '1') + ' à ' + f(G.lean, '1') + ' kg')}
@@ -415,7 +415,7 @@ a[href$="exercices.html#ex7"] { color: #8a5800 !important; }
     <div class="ex-body">
       <div class="ex-stats">
         <div class="ex-s"><div class="ex-s-lbl">Séries × Reps</div><div class="ex-s-val">${it.sets} × ${it.reps.replace(/ \(.*\)$/, '')}</div></div>
-        <div class="ex-s"><div class="ex-s-lbl">Repos</div><div class="ex-s-val">${it.rest} sec</div></div>
+        <div class="ex-s"><div class="ex-s-lbl">Repos</div><div class="ex-s-val">${it.rest} s</div></div>
         <div class="ex-s"><div class="ex-s-lbl">Tempo</div><div class="ex-s-val">${e.tempo}</div></div>
         <div class="ex-s"><div class="ex-s-lbl">RIR B1·B2·B3</div><div class="ex-s-val">${rir}</div></div>
       </div>
@@ -440,7 +440,7 @@ a[href$="exercices.html#ex7"] { color: #8a5800 !important; }
   ${i === 0 ? `<div class="info-box green" style="margin-bottom:10px"><h3>Échauffement — avant chaque séance (${P.WARMUP.duree})</h3><p>${P.WARMUP.etapes.map((e, k) => '①②③④⑤⑥'.charAt(k) + ' ' + e.txt).join(' · ')}</p></div>` : ''}
   <div class="info-box red" data-prive="programme.regles-${sid}" hidden></div>
   ${cards.map(card).join('\n')}
-  ${fin.length ? `<div class="finisher"><div class="finisher-title">Finisher Core</div><div class="finisher-exs">${fin.map(it => { const e = P.EXERCISES[it.ex]; return `<span class="finisher-ex">${e.name} — ${it.sets} × ${it.reps}</span><span class="finisher-ex">${e.cue}</span><span class="finisher-ex">Repos ${it.rest} sec</span>`; }).join('')}</div></div>` : ''}
+  ${fin.length ? `<div class="finisher"><div class="finisher-title">Finisher Core</div><div class="finisher-exs">${fin.map(it => { const e = P.EXERCISES[it.ex]; return `<span class="finisher-ex">${e.name} — ${it.sets} × ${it.reps}</span><span class="finisher-ex">${e.cue}</span><span class="finisher-ex">Repos ${it.rest} s</span>`; }).join('')}</div></div>` : ''}
   ${foot('Séance ' + X.name + ' — ' + X.label, i + 2)}
 </div>`;
   }
@@ -485,15 +485,15 @@ a[href$="exercices.html#ex7"] { color: #8a5800 !important; }
     }).join('');
     const B = P.BLOCKS;
     return `<div class="page pb">
-  <div class="sh">Jours de Repos — ${D.jours} (${int(c.kcal)} kcal)</div>
+  <div class="sh">Jours de repos — ${D.jours} (${int(c.kcal)} kcal)</div>
   <table class="strength-table" style="margin-bottom:8px"><thead><tr><th>Heure</th><th>Repas</th><th>Macros</th></tr></thead><tbody>${rows}</tbody></table>
   <div class="info-box gold" style="margin-bottom:14px"><p><b>Total ≈ ${int(t.kcal)} kcal · P ${t.p} g · G ${t.g} g · L ${t.l} g (cible ${int(c.kcal)} · ${c.p} · ${c.g} · ${c.l})</b> — ${D.remarque}</p></div>
-  <div class="sh">Mes Compléments Alimentaires</div>
+  <div class="sh">Mes compléments alimentaires</div>
   ${al.length ? `<div class="info-box red" style="margin-bottom:10px"><h3>Cumul à corriger (limites EFSA, toutes sources)</h3><p>${al.map(a => a.texte).join(' ')}</p></div>` : ''}
   <div class="supp-grid">${supp}</div>
-  <div class="sh">Repères de Charges — Départ → 12 Mois</div>
+  <div class="sh">Repères de charges — départ → 12 mois</div>
   <table class="strength-table"><thead><tr><th>Exercice</th><th>Charge de départ</th><th>Repère à 12 mois</th><th>Départ / repère</th></tr></thead><tbody>${charges}</tbody></table>
-  <div class="info-box blue" style="margin-top:14px"><h3>Règle de progression des charges</h3><p><b>${B.B2.name}</b> (semaines ${B.B2.weeks}) : ${B.B2.desc} Aux haltères, un palier vaut 1 à 2 kg ; aux machines, 2,5 à 5 kg. Jamais d'augmentation si la technique se dégrade.</p></div>
+  <div class="info-box blue" style="margin-top:14px"><h3>Règle de progression des charges</h3><p><b>Double progression</b>, dans tous les blocs : quand toutes les séries atteignent le haut de la fourchette, +1 palier de charge, puis on repart du bas de la fourchette. Aux haltères, un palier vaut 1 à 2 kg ; aux machines, 2,5 à 5 kg. Jamais d'augmentation si la technique se dégrade.</p></div>
   <div class="info-box green" style="margin-top:10px"><h3>Lexique RIR &amp; Tempo</h3><p><b>RIR</b> (Reps In Reserve) = répétitions gardées en réserve avant l'échec. Il évolue selon le bloc : <b>B1 = ${B.B1.rirC} · B2 = ${B.B2.rirC} · B3 = ${B.B3.rirC} (polyarticulaires) / ${B.B3.rirI} (isolations) · Deload = ${B.DL.rirC}</b>. L’onglet Séance affiche la bonne valeur chaque semaine. &nbsp;|&nbsp; <b>Tempo 3-1-2-0 :</b> 3 s de phase freinée (la charge descend ou le câble revient) · 1 s de pause en étirement · 2 s de phase d’effort · 0 s de pause en contraction.</p></div>
   ${foot('Programme complet · 12 mois', TOTAL)}
 </div>`;

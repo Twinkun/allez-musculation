@@ -1390,7 +1390,7 @@ span[data-az="nutrition.rest.delta|+int"] { color: #626784 !important; }
     <div class="hero-left">
       <div class="hero-badge">
         <span></span>
-        Plan Nutrition Personnalisé
+        Plan nutrition personnalisé
       </div>
       <h1>FORGE<br><em>TON</em><br>CORPS</h1>
       <p>Plan nutritionnel calculé sur mesure pour ta morphologie, ton objectif de prise de masse lente (construire du muscle en gardant le ventre sous contrôle) et ton niveau d'activité. Basé sur la formule Mifflin-St Jeor.</p>
@@ -1400,18 +1400,18 @@ span[data-az="nutrition.rest.delta|+int"] { color: #626784 !important; }
       <div class="hero-stats">
         <div class="hero-stat-item">
           <div class="hero-stat-val" data-az="nutrition.train.kcal|int"></div>
-          <div class="hero-stat-lbl">Kcal jour de muscu</div>
+          <div class="hero-stat-lbl">kcal jour de muscu</div>
         </div>
         <div class="hero-stat-item">
           <div class="hero-stat-val" data-az="nutrition.pingpong.kcal|int"></div>
-          <div class="hero-stat-lbl">Kcal jour de ping-pong</div>
+          <div class="hero-stat-lbl">kcal jour de ping-pong</div>
         </div>
         <div class="hero-stat-item">
           <div class="hero-stat-val" data-az="nutrition.rest.kcal|int"></div>
-          <div class="hero-stat-lbl">Kcal repos</div>
+          <div class="hero-stat-lbl">kcal jour de repos</div>
         </div>
         <div class="hero-stat-item">
-          <div class="hero-stat-val"><span data-az="nutrition.proteines"></span> g</div>
+          <div class="hero-stat-val"><span data-az="nutrition.proteines"></span>&nbsp;g</div>
           <div class="hero-stat-lbl">Protéines / jour</div>
         </div>
       </div>
@@ -1434,7 +1434,7 @@ span[data-az="nutrition.rest.delta|+int"] { color: #626784 !important; }
 <!-- SECTION 1 : CALORIES -->
 <div class="section" id="sec-calories">
   <div class="section-label">Calories</div>
-  <div class="section-title">Ton Budget Calorique</div>
+  <div class="section-title">Ton budget calorique</div>
   <div class="section-sub">Dépense calculée jour par jour : métabolisme de base (Mifflin-St Jeor) × <span data-az="nutrition.palBase|1"></span> pour une journée de bureau sans sport, plus le coût de l'activité du jour (Compendium des activités physiques : musculation <span data-az="nutrition.muscuMet|n"></span> MET pendant <span data-az="nutrition.muscuHeures|2"></span> h, ping-pong <span data-az="nutrition.pingpongMet|n"></span> MET pendant <span data-az="nutrition.pingpongHeures|n"></span> h). C'est une estimation : ton vrai besoin peut varier d'environ ±<span data-az="nutrition.tdeeMarge|int"></span> kcal — d'où le bilan toutes les 4 semaines (voir Conseils). Stratégie prise de masse lente, par rapport à la dépense de chaque jour : <span data-az="nutrition.train.delta|+int"></span> kcal les jours de muscu, <span data-az="nutrition.pingpong.delta|+int"></span> kcal les jours de ping-pong, <span data-az="nutrition.rest.delta|+int"></span> kcal au repos.</div>
 
   <!-- FORMULE -->
@@ -1490,7 +1490,7 @@ span[data-az="nutrition.rest.delta|+int"] { color: #626784 !important; }
       <div class="cycling-desc">Dépense du jour <span data-az="nutrition.rest.delta|+int"></span> kcal. Protéines maintenues. Glucides réduits, lipides un peu augmentés.</div>
     </div>
     <div class="cycling-card c">
-      <div class="cycling-day">Moyenne Semaine</div>
+      <div class="cycling-day">Moyenne de la semaine</div>
       <div class="cycling-kcal-big" data-az="nutrition.moyenne|int"></div>
       <div style="font-size:.75rem;color:var(--text-light);">kcal</div>
       <div class="cycling-desc"><span data-az="nutrition.joursSeance"></span> jours de muscu + <span data-az="nutrition.joursPingpong"></span> de ping-pong + <span data-az="nutrition.joursRepos"></span> de repos = léger surplus (<span data-az="nutrition.ecartMoyen|+int"></span> kcal/j) : environ +0,25 kg par mois, surtout du muscle.</div>
@@ -1570,7 +1570,7 @@ span[data-az="nutrition.rest.delta|+int"] { color: #626784 !important; }
 <!-- SECTION 2 : MACROS -->
 <div class="section" id="sec-macros">
   <div class="section-label">Macronutriments</div>
-  <div class="section-title">Répartition des Macros</div>
+  <div class="section-title">Répartition des macros</div>
   <div class="section-sub">Basé sur les jours de muscu. Mêmes protéines tous les jours ; glucides <span data-az="nutrition.pingpong.g"></span> g et lipides <span data-az="nutrition.pingpong.l"></span> g les jours de ping-pong, glucides <span data-az="nutrition.rest.g"></span> g et lipides <span data-az="nutrition.rest.l"></span> g les jours de repos.</div>
 
   <div class="macro-visual reveal">
@@ -1586,7 +1586,7 @@ span[data-az="nutrition.rest.delta|+int"] { color: #626784 !important; }
         </div>
       </div>
       <div class="macro-card-name">PROTÉINES</div>
-      <div class="macro-card-g"><span data-az="nutrition.train.p"></span><span class="macro-card-unit">g/j</span></div>
+      <div class="macro-card-g"><span data-az="nutrition.train.p"></span><span class="macro-card-unit"> g/j</span></div>
       <div class="macro-card-detail">
         <span data-az="nutrition.train.pParKg|2"></span> g par kg de poids corporel<br>
         <span data-az="nutrition.train.pKcal|int"></span> kcal · Synthèse musculaire<br>
@@ -1606,7 +1606,7 @@ span[data-az="nutrition.rest.delta|+int"] { color: #626784 !important; }
         </div>
       </div>
       <div class="macro-card-name">GLUCIDES</div>
-      <div class="macro-card-g"><span data-az="nutrition.train.g"></span><span class="macro-card-unit">g/j</span></div>
+      <div class="macro-card-g"><span data-az="nutrition.train.g"></span><span class="macro-card-unit"> g/j</span></div>
       <div class="macro-card-detail">
         <span data-az="nutrition.train.gParKg|1"></span> g par kg de poids corporel<br>
         <span data-az="nutrition.train.gKcal|int"></span> kcal · Performance & récupération<br>
@@ -1626,7 +1626,7 @@ span[data-az="nutrition.rest.delta|+int"] { color: #626784 !important; }
         </div>
       </div>
       <div class="macro-card-name">LIPIDES</div>
-      <div class="macro-card-g"><span data-az="nutrition.train.l"></span><span class="macro-card-unit">g/j</span></div>
+      <div class="macro-card-g"><span data-az="nutrition.train.l"></span><span class="macro-card-unit"> g/j</span></div>
       <div class="macro-card-detail">
         <span data-az="nutrition.train.lParKg|2"></span> g par kg de poids corporel<br>
         <span data-az="nutrition.train.lKcal|int"></span> kcal · Hormones & vitamines<br>
@@ -1641,7 +1641,7 @@ span[data-az="nutrition.rest.delta|+int"] { color: #626784 !important; }
 <!-- SECTION 3 : ALIMENTS PRIORITAIRES -->
 <div class="section" id="sec-aliments">
   <div class="section-label">Alimentation</div>
-  <div class="section-title">Aliments Prioritaires</div>
+  <div class="section-title">Aliments prioritaires</div>
   <div class="section-sub">Les meilleurs choix pour chaque macro. Valeurs de la table Ciqual 2025 (Anses) pour les aliments du plan repas.</div>
 
   <div class="foods-grid reveal">
@@ -1690,8 +1690,8 @@ span[data-az="nutrition.rest.delta|+int"] { color: #626784 !important; }
 
 <!-- SECTION 4 : PLAN DE REPAS -->
 <div class="section" id="sec-repas">
-  <div class="section-label">Exemple de Journée</div>
-  <div class="section-title">Plan Repas — Journées Types</div>
+  <div class="section-label">Exemple de journée</div>
+  <div class="section-title">Plan repas — journées types</div>
   <div class="section-sub">Quatre journées types : les deux créneaux de séance (lundi et jeudi, samedi), le jour de ping-pong et le jour de repos. Totaux calculés depuis les ingrédients avec la table Ciqual 2025 (Anses). Les compléments sont placés au bon moment.</div>
 
   <div class="plan-toggle" id="planTabs" role="tablist" aria-label="Journée type"></div>
@@ -1704,9 +1704,9 @@ span[data-az="nutrition.rest.delta|+int"] { color: #626784 !important; }
 
 <!-- SECTION 5 : COMPLÉMENTS ALIMENTAIRES -->
 <div class="section" id="sec-complements">
-  <div class="section-label">Compléments Alimentaires</div>
+  <div class="section-label">Compléments alimentaires</div>
   <div class="section-title">Tes <span data-az="supp.nb"></span> Compléments — Dans l'Ordre d'Importance</div>
-  <div class="section-sub">Chaque effet est noté selon son niveau de preuve : A solide, B modéré, C faible ou non démontré. Les compléments ne représentent que quelques pourcents du résultat : entraînement, protéines, sommeil et régularité font le reste.</div>
+  <div class="section-sub">Chaque effet est noté selon son niveau de preuve : A solide, B modéré, C faible ou non démontré. Les compléments ne représentent que quelques pour cent du résultat : entraînement, protéines, sommeil et régularité font le reste.</div>
 
   <div id="suppSafety"></div>
   <div class="supp-grid reveal" id="suppGrid"></div>
@@ -1717,7 +1717,7 @@ span[data-az="nutrition.rest.delta|+int"] { color: #626784 !important; }
 <!-- SECTION 6 : HYDRATATION -->
 <div class="section" id="sec-hydratation">
   <div class="section-label">Hydratation</div>
-  <div class="section-title">L'Eau, Premier Complément</div>
+  <div class="section-title">L'eau, premier complément</div>
   <div class="section-sub">Perdre ~2 % de son poids en eau suffit à faire baisser la performance (surtout l'endurance) et la concentration. Repère simple : urines jaune pâle.</div>
 
   <div class="hydration-block reveal">
@@ -1771,7 +1771,7 @@ span[data-az="nutrition.rest.delta|+int"] { color: #626784 !important; }
 <!-- SECTION 7 : CONSEILS PRISE DE MASSE LENTE -->
 <div class="section" id="sec-conseils">
   <div class="section-label">Stratégie</div>
-  <div class="section-title">Conseils Prise de Masse Lente</div>
+  <div class="section-title">Conseils pour la prise de masse lente</div>
   <div class="section-sub">Débutant + <span data-az="goals.bf0|n"></span> % de masse grasse : un petit surplus construit le muscle vite sans faire grossir le ventre, à condition de prendre lentement (~0,25 kg par mois, <span data-az="goals.dWeight|+n"></span> kg sur l'année). Il faut suivre les bons indicateurs.</div>
 
   <div class="adjust-box reveal">
@@ -1817,7 +1817,7 @@ span[data-az="nutrition.rest.delta|+int"] { color: #626784 !important; }
       <div class="conseil-icon">🧘</div>
       <div class="conseil-body">
         <h3>Vacuum : posture, pas brûle-graisse</h3>
-        <p>Le vacuum renforce le transverse et aide à mieux « tenir » le ventre. Mais seule la perte de gras réduit réellement le tour de taille : en prise lente, vise une taille stable ; elle baissera lors d'une phase de sèche.</p>
+        <p>Le vacuum renforce le transverse et aide à mieux « tenir » le ventre. Mais seule la perte de gras réduit réellement le tour de taille : en prise lente, elle baisse peu (objectif : −1,5 cm sur l'année) ; elle baissera davantage lors d'une phase de sèche.</p>
       </div>
     </div>
     <div class="conseil-card">
@@ -1849,7 +1849,7 @@ span[data-az="nutrition.rest.delta|+int"] { color: #626784 !important; }
 <!-- SECTION 8 : ERREURS -->
 <div class="section" id="sec-erreurs">
   <div class="section-label">À Éviter</div>
-  <div class="section-title">Erreurs Nutritionnelles à Éviter</div>
+  <div class="section-title">Erreurs nutritionnelles à éviter</div>
   <div class="section-sub">Les 8 erreurs les plus fréquentes chez les débutants. Évite-les dès le départ.</div>
 
   <div class="erreurs-list">
@@ -1933,8 +1933,8 @@ span[data-az="nutrition.rest.delta|+int"] { color: #626784 !important; }
 
 <!-- SECTION TOP 50 PLATS -->
 <div class="section" id="sec-top50">
-  <div class="section-label">Cuisine Pratique</div>
-  <div class="section-title">Top 50 Plats Pour Tes Objectifs</div>
+  <div class="section-label">Cuisine pratique</div>
+  <div class="section-title">Top 50 des plats pour tes objectifs</div>
   <div class="section-sub">Les 50 recettes de la page Recettes, en résumé. Cuisines du monde (Japon, Italie, Mexique, Inde, Thaïlande, Liban…). Calories et macros calculées depuis les ingrédients de chaque fiche, huile de cuisson comprise, avec la table Ciqual 2025 de l'Anses.</div>
 
   <div class="top10-list">
@@ -2029,7 +2029,7 @@ span[data-az="nutrition.rest.delta|+int"] { color: #626784 !important; }
     <div class="top10-card" data-rec="r12">
       <div class="top10-rank">12</div>
       <div class="top10-body">
-        <div class="top10-title">Steak Haché 5% · Pâtes Complètes · Sauce Tomate Maison</div>
+        <div class="top10-title">Steak Haché 5 % · Pâtes Complètes · Sauce Tomate Maison</div>
         <div class="top10-macros">
           <div class="meal-macro-pill p">P <span data-rv="p"></span>&nbsp;g</div>
           <div class="meal-macro-pill c">G <span data-rv="g"></span>&nbsp;g</div>
@@ -2320,7 +2320,7 @@ span[data-az="nutrition.rest.delta|+int"] { color: #626784 !important; }
     <div class="top10-card" data-rec="r23">
       <div class="top10-rank">23</div>
       <div class="top10-body">
-        <div class="top10-title">Cottage Cheese · Fruits Rouges · Granola Protéiné</div>
+        <div class="top10-title">Cottage Cheese · Fruits Rouges · Granola</div>
         <div class="top10-macros">
           <div class="meal-macro-pill p">P <span data-rv="p"></span>&nbsp;g</div>
           <div class="meal-macro-pill c">G <span data-rv="g"></span>&nbsp;g</div>
@@ -2801,7 +2801,7 @@ span[data-az="nutrition.rest.delta|+int"] { color: #626784 !important; }
 <!-- SECTION LISTE DE COURSES -->
 <div class="section" id="sec-courses">
   <div class="section-label">Pratique</div>
-  <div class="section-title">Liste de Courses Auto</div>
+  <div class="section-title">Liste de courses automatique</div>
   <div class="section-sub">Coche les repas que tu veux cuisiner cette semaine : la liste additionne les ingrédients des fiches, en grammes, groupés par rayon.</div>
 
   <div class="courses-meal-grid" id="coursesMeals"></div>
