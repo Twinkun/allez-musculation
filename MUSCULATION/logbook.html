@@ -426,7 +426,7 @@ button, a, [onclick], input, select, label {
 <div class="tabs-bar">
   <button class="tab-btn active" id="tabS" data-action="showTab" data-args="seance">📋 Séance du jour</button>
   <button class="tab-btn" id="tabH" data-action="showTab" data-args="historique">📈 Historique</button>
-  <button class="tab-btn" id="tabC" data-action="showTab" data-args="courbes">📊 Courbes Force</button>
+  <button class="tab-btn" id="tabC" data-action="showTab" data-args="courbes">📊 Courbes de force</button>
 </div>
 
 <div class="backup-bar">
@@ -670,7 +670,7 @@ function stat(v,l){ return '<div class="hero-stat"><div class="hstat-v">'+v+'</d
 /* ── BLOC EN COURS (périodisation, source : core.js) ── */
 function blockBanner() {
   var st = ALLEZ.status(), b = st.block, txt;
-  if (!st.set) txt = '<b>Date de départ non définie</b> — choisis ton jour J sur le <a href="dashboard.html">dashboard</a>. En attendant : consignes du Bloc 1 (RIR 3, technique).';
+  if (!st.set) txt = '<b>Date de départ non définie</b> — choisis ton jour J sur le <a href="dashboard.html">tableau de bord</a>. En attendant : consignes du bloc 1 (RIR 3, technique).';
   else if (!st.started) txt = '<b>Avant le jour J (J-' + st.daysUntil + ')</b> — séance d\'essai : charges légères, RIR 3, cale tes réglages machines.';
   else txt = '<b>Semaine ' + st.week + '/52 · ' + b.code + ' ' + b.name + '</b> — ' + b.desc;
   return '<div class="blk-banner blk-' + (st.started ? b.code : 'B1') + '">' + txt + '</div>';

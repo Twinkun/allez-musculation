@@ -153,7 +153,7 @@
       "src": "Ciqual 11013"
     },
     "oeuf": {
-      "nom": "Oeuf cru",
+      "nom": "Œuf cru",
       "kcal": 140.0,
       "p": 12.8,
       "g": 0.06,
@@ -961,7 +961,7 @@
             "1 banane après 1 h, 1 banane après 2 h"
           ],
           "prix": 0.5,
-          "note": "Au-delà d'1 h d'effort, 30 à 60 g de glucides par heure aident à garder la lucidité et la vitesse en fin de séance.",
+          "note": "Au-delà d'1 h d'effort, un peu de glucides aide à garder la lucidité et la vitesse en fin de séance : à l'intensité d'un club, ces 2 bananes suffisent.",
           "compo": [
             [
               "banane",

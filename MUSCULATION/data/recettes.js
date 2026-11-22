@@ -51,7 +51,7 @@
     falafel: {"nom":"Falafels","kcal":211,"p":7.38,"g":17.7,"l":10.8,"src":"Ciqual 25590","rayon":"Traiteur"},
     farinesarrasin: {"nom":"Farine de sarrasin","kcal":348,"p":11.5,"g":68.4,"l":2.19,"src":"Ciqual 9540","rayon":"Féculents & céréales"},
     fecule: {"nom":"Fécule de maïs","kcal":365,"p":0.26,"g":90.4,"l":0.05,"src":"Ciqual 9510","rayon":"Féculents & céréales"},
-    feta: {"nom":"Feta","kcal":284,"p":14.8,"g":0.45,"l":24.3,"src":"Ciqual 12066","rayon":"Œufs & produits laitiers"},
+    feta: {"nom":"Féta","kcal":284,"p":14.8,"g":0.45,"l":24.3,"src":"Ciqual 12066","rayon":"Œufs & produits laitiers"},
     fromagefrais: {"nom":"Fromage frais","kcal":133,"p":10.6,"g":5.12,"l":7.48,"src":"Ciqual 12069","rayon":"Œufs & produits laitiers"},
     fruitsrouges: {"nom":"Fruits rouges (surgelés)","kcal":47.9,"p":1.19,"g":5.83,"l":0.8,"src":"Ciqual 13015","rayon":"Fruits & légumes"},
     gnocchi: {"nom":"Gnocchis","kcal":176,"p":4.66,"g":35,"l":1.42,"src":"Ciqual 26264","rayon":"Féculents & céréales"},
@@ -104,7 +104,7 @@
     skyr: {"nom":"Skyr","kcal":60,"p":11.3,"g":4,"l":0,"src":"USDA FDC 2400949","rayon":"Œufs & produits laitiers"},
     soba: {"nom":"Nouilles soba","kcal":348,"p":11.5,"g":68.4,"l":2.19,"src":"Ciqual 9540 — proxy : farine de sarrasin (nouilles 100 % sarrasin absentes de Ciqual)","rayon":"Féculents & céréales"},
     sucre: {"nom":"Sucre","kcal":399,"p":0,"g":99.7,"l":0,"src":"Ciqual 31016","rayon":"Épicerie & condiments"},
-    tahin: {"nom":"Tahin (crème de sésame)","kcal":631,"p":20.3,"g":13.8,"l":53.4,"src":"Ciqual 15203","rayon":"Épicerie & condiments"},
+    tahin: {"nom":"Tahini (crème de sésame)","kcal":631,"p":20.3,"g":13.8,"l":53.4,"src":"Ciqual 15203","rayon":"Épicerie & condiments"},
     thon: {"nom":"Thon (boîte, égoutté)","kcal":143,"p":26.8,"g":0,"l":3.94,"src":"Ciqual 26039","rayon":"Viandes & poissons"},
     tofu: {"nom":"Tofu ferme","kcal":147,"p":14.7,"g":2.87,"l":8.5,"src":"Ciqual 20904","rayon":"Traiteur"},
     tomate: {"nom":"Tomates","kcal":17.5,"p":0.5,"g":3.42,"l":0.25,"src":"Ciqual 20276","rayon":"Fruits & légumes","piece":120},
@@ -112,7 +112,7 @@
     tomatepelee: {"nom":"Tomates pelées (boîte)","kcal":21.8,"p":0.79,"g":3.15,"l":0.25,"src":"Ciqual 20137","rayon":"Légumineuses & conserves"},
     tortilla: {"nom":"Tortillas de blé","kcal":320,"p":8.79,"g":53,"l":7.48,"src":"Ciqual 7815","rayon":"Féculents & céréales","piece":62},
     vermicelleriz: {"nom":"Nouilles / vermicelles de riz","kcal":365,"p":7.81,"g":80.5,"l":1,"src":"Ciqual 9900","rayon":"Féculents & céréales"},
-    wakame: {"nom":"Wakame séché","kcal":201,"p":12.2,"g":13.3,"l":1.5,"src":"Ciqual 20999","rayon":"Épicerie & condiments"},
+    wakame: {"nom":"Wakamé séché","kcal":201,"p":12.2,"g":13.3,"l":1.5,"src":"Ciqual 20999","rayon":"Épicerie & condiments"},
     whey: {"nom":"Whey","kcal":352,"p":78.1,"g":3.15,"l":1.56,"src":"USDA FDC 173180","rayon":"Épicerie & condiments"}
   };
 
@@ -219,7 +219,7 @@
         {"q":"q.s.","nom":"Ciboulette, persil frais, sel, poivre","note":"","a":[]}
       ] },
     r09: { titre: "Crevettes Sautées · Riz · Épinards · Ail",
-      note: "Les crevettes font partie des aliments les plus riches en protéines pour leurs calories. La règle se résume au <strong>C contre O</strong> : en forme de C, elles sont cuites ; en forme de O, trop cuites. Tout se joue en 30 secondes. Poêle froide ou trop pleine : cuis en deux fois. L'ail brûlé est amer : toujours en fin de cuisson.",
+      note: "Les crevettes font partie des aliments les plus riches en protéines pour leurs calories. La règle se résume au <strong>C contre O</strong> : en forme de C, elles sont cuites ; en forme de O, trop cuites. Tout se joue en 30 secondes. Poêle bien chaude et pas trop pleine : sinon, cuis en deux fois. L'ail brûlé est amer : toujours en fin de cuisson.",
       lignes: [
         {"q":"200 g","nom":"Crevettes décortiquées crues","note":"Surgelées conviennent. Décongeler 1 h au frigo ou 15 min dans eau froide. Jamais au micro-ondes — elles commencent à cuire","a":[["crevette",200]]},
         {"q":"45 g","nom":"Riz basmati sec","note":"","a":[["basmati_cru",45]]},
@@ -244,7 +244,7 @@
         {"q":"q.s.","nom":"Oignons verts émincés, shichimi (7 épices)","note":"","a":[]}
       ] },
     r11: { titre: "Salade Niçoise Protéinée",
-      note: "Trois sources de protéines : thon, œufs et un peu de haricots verts. Le thon est une bonne base, mais <strong>varie les poissons dans la semaine</strong> (mercure : thon et gros prédateurs à limiter, sardine, maquereau ou saumon en alternance). <strong>Sers à température ambiante</strong> : tomates et pommes de terre ont plus de goût à 18-20 °C.",
+      note: "Deux sources de protéines : thon et œufs. Le thon est une bonne base, mais <strong>varie les poissons dans la semaine</strong> (mercure : thon et gros prédateurs à limiter, sardine, maquereau ou saumon en alternance). <strong>Sers à température ambiante</strong> : tomates et pommes de terre ont plus de goût à 18-20 °C.",
       lignes: [
         {"q":"160 g","nom":"Thon au naturel en boîte","note":"Égoutté soigneusement. Éviter le thon à l'huile — redondant avec l'huile d'olive de la vinaigrette","a":[["thon",160]]},
         {"q":"3","nom":"Œufs","note":"Durs — 9 minutes précises dans eau bouillante","a":[["oeuf",156]]},
@@ -526,7 +526,7 @@
         {"q":"sauce","nom":"Yaourt + citron + ail (option)","note":"","a":[]}
       ] },
     r38: { titre: "Pâtes au Thon · Citron · Ail · Parmesan",
-      note: "Express (15 min) et très protéiné à partir de placard. L'eau de cuisson amidonnée fait une sauce qui nappe sans crème. Le citron casse le côté « boîte » du thon.",
+      note: "Express (15 min) et très protéiné, avec des produits du placard. L'eau de cuisson amidonnée fait une sauce qui nappe sans crème. Le citron casse le côté « boîte » du thon.",
       lignes: [
         {"q":"100 g","nom":"Pâtes complètes sèches","note":"","a":[["patescompletes",100]]},
         {"q":"2 boîtes","nom":"Thon naturel (200 g égoutté)","note":"","a":[["thon",200]]},

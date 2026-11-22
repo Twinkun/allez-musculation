@@ -10,7 +10,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="ALLEZ">
 <link rel="apple-touch-icon" href="icon-192.png">
-<title>Projection 12 Mois — ALLEZ</title>
+<title>Projection 12 mois — ALLEZ</title>
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/base.css">
 <script src="core.js"></script>
@@ -406,7 +406,7 @@ button, a, [onclick], input, select, label {
   <div class="hero-content">
     <div class="hero-badge"><span></span>Transformation physique · 12 mois</div>
     <h1>PROJECTION<br><em>PHYSIQUE</em></h1>
-    <p>Timeline visuelle mois par mois. Photographies mensuelles + métriques projetées pour documenter et comparer l'évolution réelle de ta transformation.</p>
+    <p>Chronologie visuelle mois par mois. Photographies mensuelles + métriques projetées pour documenter et comparer l'évolution réelle de ta transformation.</p>
     <div class="hero-stats">
       <div>
         <div class="hero-stat-val"><span data-az="goals.weight0|n"></span> kg</div>
@@ -432,7 +432,7 @@ button, a, [onclick], input, select, label {
 <div class="section">
   <div class="section-label">Référence</div>
   <div class="section-title">Point de départ</div>
-  <div class="section-sub">Tes mesures de départ (profil). <strong>Le point zéro, c'est le jour J</strong> (<span id="jDay">date à choisir sur le dashboard</span>) : c'est ce point zéro qui servira à toutes les comparaisons. Même heure, même lumière, mêmes angles.</div>
+  <div class="section-sub">Tes mesures de départ (profil). <strong>Le point zéro, c'est le jour J</strong> (<span id="jDay">date à choisir sur le tableau de bord</span>) : c'est ce point zéro qui servira à toutes les comparaisons. Même heure, même lumière, mêmes angles.</div>
 
   <div class="start-card reveal">
     <div class="start-card-inner">
@@ -490,7 +490,7 @@ button, a, [onclick], input, select, label {
 
 <!-- ── TIMELINE 12 MOIS ── -->
 <div class="section">
-  <div class="section-label">Timeline</div>
+  <div class="section-label">Chronologie</div>
   <div class="section-title">Évolution mois par mois</div>
   <div class="section-sub">Photos à prendre à chaque date anniversaire du jour J, le matin à jeun. Même position, même lumière naturelle. Les étapes M3 · M6 · M9 · M12 sont les bilans comparatifs.</div>
 
@@ -501,7 +501,7 @@ button, a, [onclick], input, select, label {
 </main>
 
 <footer>
-  <span>ALLEZ — Projection Physique 12 Mois · Prise de masse lente <span data-az="goals.weight0|n"></span> → ~<span data-az="goals.weight|n"></span> kg · <span data-az="goals.bf0|n"></span> → <span data-az="goals.bf|n"></span> %</span>
+  <span>ALLEZ — Projection physique 12 mois · Prise de masse lente <span data-az="goals.weight0|n"></span> → ~<span data-az="goals.weight|n"></span> kg · <span data-az="goals.bf0|n"></span> → <span data-az="goals.bf|n"></span> %</span>
   <span>
     <a href="index.html">Accueil</a> &nbsp;·&nbsp;
     <a href="progression.html">Progression</a> &nbsp;·&nbsp;
@@ -529,7 +529,7 @@ const TIMELINE_DATA = [
     sil: { sw: 46, ww: 34, hw: 42, at: 8.5 },
     strengths: [
       'Biceps = ton meilleur groupe : il réagira vite',
-      'Taille naturellement fine — le levier de la silhouette en V est déjà là',
+      'Hanches étroites et ossature fine — le levier de la silhouette en V est déjà là',
       'Courbatures fortes la 1re semaine, puis nettement moins',
     ],
     changes: [
@@ -1048,7 +1048,7 @@ renderTimeline();
   const pb = document.getElementById('phaseBar');
   if (pb) pb.innerHTML = seg('blue',1,1,3) + seg('green',2,4,6) + seg('purple',3,7,9) + seg('gold',4,10,12);
   const j = document.getElementById('jDay');
-  if (j) j.textContent = st.set ? ALLEZ.fmtDate(st.start) : 'date provisoire : ' + ALLEZ.fmtDate(st.start) + ' — à confirmer sur le dashboard';
+  if (j) j.textContent = st.set ? ALLEZ.fmtDate(st.start) : 'date provisoire : ' + ALLEZ.fmtDate(st.start) + ' — à confirmer sur le tableau de bord';
 })();
 
 // ═══════════════════════════════════════════════════════
