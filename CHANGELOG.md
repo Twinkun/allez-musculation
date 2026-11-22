@@ -1,5 +1,40 @@
 # Journal des changements — ALLEZ
 
+## Relecture cohérence et wording (22/11/2026, branche `relecture-coherence`)
+
+Lecture intégrale du texte (pages rendues avec le profil privé, chaînes JavaScript, `data/*.js`, fichier privé), confrontée au modèle (`ALLEZ.PROGRAM`, `GOALS`, `NUTRITION`, `SUPPLEMENTS`), puis correcteur orthographique (Hunspell fr) et contrôles typographiques.
+
+### Programme (`data/programme.js`)
+- Tractions : « 5-8, arrêt à 1-2 reps de l'échec » codé dans les répétitions contredisait le RIR du bloc (3 au bloc 1, 4+ en deload) → « 5-8 », le RIR vient du bloc ; repère « élastique, ou tirage vertical 40-45 kg » (au lieu de « élastique ou 40-45 kg »).
+- Ping-pong : « repos du haut du corps » → « pas de musculation » (le bras de frappe et l'épaule travaillent).
+- Élévations latérales : charges en « kg/main » comme les autres exercices aux haltères ; extension overhead : bloc 3 à 16 × 12 (la séance prescrit 3 × 12, pas 10) ; curl concentré : « Biceps (isolation) » au lieu de « pic » (la forme du pic est génétique).
+
+### Contradictions entre pages
+- Taille : plus de « taille fine grâce au core » ni de « taille naturellement fine » face à un tour de taille à réduire → hanches étroites et ossature fine ; la baisse vient du gras et des côtes basses.
+- Caféine : « 3 à 6 mg/kg, un café suffit » (Hygiène de vie) contre « ≤ 200 mg » (Nutrition) → environ 3 mg/kg (≈ 200 mg), repère EFSA 2015 ajouté aux sources.
+- Ping-pong pendant le club : « 30 à 60 g de glucides par heure » alors que le plan donne 2 bananes → reformulé.
+- Posture : « jamais plat lourd » contre « aucun interdit, juste un ordre de priorité » → « le plat lourd n'est pas prioritaire » ; vacuum : 10-20 s au début (comme la fiche et la routine).
+- Remise de service : plus de « remets court » qui contredisait « joue long, c'est ta force ».
+- Progression : le nombre de séries change aussi d'un bloc à l'autre ; badge de taille aligné sur l'objectif de l'année (−1,5 cm) ; M4 : la taille baisse « encore un peu ».
+- Sac de sport : le shaker de whey (comme dans Nutrition) au lieu de la créatine ; cuisine du dimanche : 3 jours au frigo, le reste au congélateur.
+- Check-list Hygiène de vie : compléments d'avant séance ajoutés (créatine, collagène).
+
+### Exactitude
+- Fiches : élévations latérales (erreur « paumes en supination » corrigée par une consigne sur la rotation interne ; pause en haut, pas en bas, comme le tempo) ; rowing câble prise large (mains plus larges que les épaules, coudes écartés à hauteur du bas de la poitrine) ; rowing haltère (« vers l'épaule » sollicite le haut du dos, pas les biceps) ; formulations exagérées retirées (« ça ne sert à rien », « corriger la cyphose »).
+- Recette 11 : « trois sources de protéines… dont les haricots verts » → deux (thon, œufs).
+- Nutrition : « Skyr nature » (le fromage blanc 0 % n'a pas 11 g de protéines) ; lipides « au moins 20 % des calories ».
+
+### Français et typographie
+- Accords (« le tour de taille… il baisse », « le grand dorsal donne »), « décongélation », « Œuf », « inversé », « pour ne pas », « topspinner », « joueur à picots », « service imparable ».
+- Anglicismes : stretch, lats, delts, core, Check Posture, lat pulldown, Timeline, Journaling, Notifs, snooze, stack, Prep, Pull-ups, Infraspinatus/teres, SCM, rectus.
+- Casse et cohérence : « Tes 6 compléments, par ordre d'importance », « À éviter », « Courbes de force », « tableau de bord », « jours de repos », pieds de page, « 160 g », libellés du profil ; noms d'ingrédients (« Tahini », « Wakamé », « Féta ») via `_prive/gen/gen_recettes_js.js`.
+
+### Fichier privé
+- 30 corrections (fiches, posture, analyse, règles du dos) : à réimporter (Profil → Importer mon fichier privé).
+
+### Vérifié
+- 81 tests Node ; `phase6.js` 21/21 (132 liens internes) ; `etats.js`, `rogne.js`, `colonnes.js` : mêmes constats qu'avant (cible de 14 px dans la modale Séance rapide, 17 éléments rognés sur le tableau de bord), aucun nouveau.
+
 ## Relecture du texte (21/11/2026, branche `wording-final`)
 
 Relecture de tout le texte affiché (16 pages avec le profil réel, 50 recettes dépliées, 29 fiches), puis double vérification dans les sources.

@@ -157,7 +157,7 @@ label.az-btn:focus-within { outline: 2px solid var(--az-nuit); outline-offset: 2
   const prive = () => ALLEZ.lsGet('px_prive', null) || { schemaVersion: 1, blocs: {}, horaires: {} };
   function renderHoraires() {
     const h = prive().horaires || {};
-    $('horaires').innerHTML = Object.keys(SLOTS).map(k => `<label class="az-field">Séance — ${esc(SLOTS[k].join(' et '))}<input type="time" id="h_${k}" value="${esc(h[k] || '')}"></label>`).join('')
+    $('horaires').innerHTML = Object.keys(SLOTS).map(k => `<label class="az-field">Séance du ${esc(SLOTS[k].map(j => j.toLowerCase()).join(' et du '))}<input type="time" id="h_${k}" value="${esc(h[k] || '')}"></label>`).join('')
       + `<label class="az-field">Début du club de ping-pong (${esc(Object.keys(ALLEZ.PROGRAM.otherDays).map(d => ALLEZ.PROGRAM.DAY_NAMES[d].toLowerCase()).join(' et '))})<input type="time" id="h_D" value="${esc(h.D || '')}"></label>`
       + `<label class="az-field">Petit-déjeuner les jours de repos<input type="time" id="h_C" value="${esc(h.C || '')}"></label>`;
   }

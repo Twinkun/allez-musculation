@@ -562,7 +562,7 @@ button[data-bloc="b1"] { color: #0b1020 !important; }
 <div class="section">
   <div class="section-label">Programme</div>
   <div class="section-title">Calendrier par bloc</div>
-  <div class="section-sub">Cycles de 13 semaines : 3 blocs de 4 semaines + 1 semaine de deload, répétés 4 fois dans l'année. Les exercices et fourchettes de reps restent les mêmes (voir Programme) — c'est l'effort (RIR) et la charge qui évoluent.</div>
+  <div class="section-sub">Cycles de 13 semaines : 3 blocs de 4 semaines + 1 semaine de deload, répétés 4 fois dans l'année. Les exercices et fourchettes de reps restent les mêmes (voir Programme) — c'est l'effort (RIR), la charge et le nombre de séries (environ 70 % au bloc 1, la moitié en deload) qui évoluent.</div>
 
   <div class="bloc-timeline reveal" tabindex="0" role="region" aria-label="Blocs du cycle (défilement horizontal)">
     <div class="bloc-item active">
@@ -643,7 +643,7 @@ button[data-bloc="b1"] { color: #0b1020 !important; }
   <div class="tracker-layout reveal">
     <div class="tracker-form">
       <h2>Nouvelle mesure</h2>
-      <div class="tracker-form-sub">Prends tes mesures le matin à jeun, avant de manger et après les toilettes.</div>
+      <div class="tracker-form-sub">Prends tes mesures le matin, à jeun et après les toilettes.</div>
       <div class="input-grid">
         <div class="input-group">
           <label>Poids (kg)</label>
@@ -745,7 +745,7 @@ button[data-bloc="b1"] { color: #0b1020 !important; }
 </main>
 
 <footer>
-  <span>ALLEZ — Suivi de Progression · <span data-az="goals.weight0|n"></span> → ~<span data-az="goals.weight|n"></span> kg · <span data-az="goals.bf0|n"></span> → <span data-az="goals.bf|n"></span> % · Prise de masse lente 12 mois</span>
+  <span>ALLEZ — Suivi de progression · <span data-az="goals.weight0|n"></span> → ~<span data-az="goals.weight|n"></span> kg · <span data-az="goals.bf0|n"></span> → <span data-az="goals.bf|n"></span> % · Prise de masse lente 12 mois</span>
   <span>
     <a href="index.html">Accueil</a> &nbsp;·&nbsp;
     <a href="exercices.html">Exercices</a> &nbsp;·&nbsp;
@@ -791,7 +791,7 @@ const SIM_FOCUS = [
   'Apprentissage moteur : la force monte vite (système nerveux), le miroir change peu. Créatine : +0,5 à 1 kg d\'eau intramusculaire, normal.',
   'Les charges continuent de monter chaque semaine. Premiers vêtements un peu plus tendus aux épaules.',
   'Fin du cycle 1 + deload. Bilan photos M3 : différence visible côte à côte, surtout épaules et bras.',
-  'Cycle 2 : charges ~5 % au-dessus du cycle 1. La taille commence à baisser au mètre ruban.',
+  'Cycle 2 : charges ~5 % au-dessus du cycle 1. La taille baisse encore un peu au mètre ruban.',
   'Le deltoïde latéral se dessine sous bonne lumière. Tractions au poids du corps possibles (quelques reps).',
   'Mi-parcours : jusqu\'à ~' + _f(_PJ.lean[6] - _G.lean0, '+n') + ' kg de masse maigre, ~' + _f(_fat(6), '+n') + ' kg de gras. Différence nette sur photos M0 / M6.',
   'Progression plus lente qu\'au début (normal). Régularité > intensité : c\'est là que beaucoup abandonnent.',
@@ -812,7 +812,7 @@ const achievements = [
   { icon:'📅', name:'Mois 1 validé', desc:'12 séances (4 semaines × 3)', locked:true },
   { icon:'⚡', name:'Force +10 %', desc:'+10 % de charge sur un exercice (onglet Séance)', locked:true },
   { icon:'🎯', name:'−2 points de MG', desc:'Masse grasse ≤ ' + ALLEZ.fmt(ALLEZ.GOALS.bf0 - 2, 'n') + ' % (mesure)', locked:true },
-  { icon:'📐', name:'Taille −2 cm', desc:'Tour de taille réduit de 2 cm', locked:true },
+  { icon:'📐', name:'Taille −1,5 cm', desc:'Tour de taille réduit de 1,5 cm (objectif de l\'année)', locked:true },
   { icon:'🔥', name:'3 semaines carrées', desc:'7 séances en 21 jours', locked:true },
   { icon:'🏆', name:'6 mois complets', desc:'78 séances (26 semaines × 3)', locked:true },
   { icon:'💎', name:'Tractions', desc:'5 tractions au poids du corps (onglet Séance, 0 kg)', locked:true },
@@ -1126,9 +1126,9 @@ function renderAchievements() {
   // 4 — −2 points de masse grasse par rapport au départ
   if (measures.some(m => m.bf && parseFloat(m.bf) <= ALLEZ.GOALS.bf0 - 2)) unlocked.add(4);
 
-  // 5 — Taille −2 cm : tour de taille réduit de 2 cm depuis la première mesure
+  // 5 — Taille −1,5 cm : tour de taille réduit de 1,5 cm depuis la première mesure (objectif an 1)
   const waists = measures.filter(m => m.waist).map(m => parseFloat(m.waist));
-  if (waists.length >= 2 && (waists[0] - Math.min(...waists)) >= 2) unlocked.add(5);
+  if (waists.length >= 2 && (waists[0] - Math.min(...waists)) >= 1.5) unlocked.add(5);
 
   // 6 — Streak 21 jours : 7 séances dans une fenêtre de 21 jours calendaires
   const sortedDates = [...allDates].sort();

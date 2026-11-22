@@ -47,7 +47,7 @@
     'elev-lat': { fiche: 2, name: 'Élévations latérales', short: 'Élévations', muscle: 'Deltoïde latéral', type: 'i', tempo: '3-0-2-1', direct: ['delt-med'], indirect: [],
       cue: 'Haltères légers · pas d\'élan · monter à l\'horizontale',
       lombaires: 'sur', consigne: 'Debout, abdos engagés, aucun élan du buste.', subs: ['elev-lat-cable'], aliases: ['Élévations latérales haltères'],
-      charges: { unit: 'kg', b1: [5, 15], b2: [6, 14], b3: [7, 12], an1: '9-10' } },
+      charges: { unit: 'kg/main', b1: [5, 15], b2: [6, 14], b3: [7, 12], an1: '9-10' } },
     'dev-militaire': { fiche: 3, name: 'Développé militaire assis', short: 'Militaire', muscle: 'Épaules · Triceps', type: 'c', tempo: '2-1-2-0', direct: ['delt-ant'], indirect: ['delt-med', 'triceps'],
       cue: 'Haltères · dos collé au dossier · abdos engagés',
       lombaires: 'prudence', consigne: 'Charge au-dessus de la tête : dossier indispensable, dos collé, pas de cambrure pour finir la répétition.', subs: ['arnold-press', 'dev-epaules-machine'], aliases: ['Développé militaire haltères assis'],
@@ -98,14 +98,14 @@
       cue: 'Debout, tronc fixe',
       lombaires: 'prudence', consigne: 'Debout : fessiers serrés, côtes basses. Si tu cambres ou balances, c\'est trop lourd.', subs: ['curl-alternes', 'curl-poulie'], aliases: [],
       charges: { unit: 'kg', b1: [20, 12], b2: [22, 11], b3: [25, 10], an1: 32 } },
-    'curl-concentre': { fiche: 17, name: 'Curl concentré', short: 'Curl concentré', muscle: 'Biceps · pic', type: 'i', tempo: '3-0-2-2', side: true, direct: ['biceps'], indirect: [],
+    'curl-concentre': { fiche: 17, name: 'Curl concentré', short: 'Curl concentré', muscle: 'Biceps (isolation)', type: 'i', tempo: '3-0-2-2', side: true, direct: ['biceps'], indirect: [],
       cue: 'Assis, coude en appui sur la cuisse',
       lombaires: 'prudence', consigne: 'Posture penchée : dos plat, coude en appui sur la cuisse, charge légère.', subs: ['curl-marteau', 'curl-poulie'], aliases: ['Curl concentré haltère'],
       charges: { unit: 'kg', b1: [8, 12], b2: [9, 12], b3: [10, 10], an1: 14 } },
     'ext-overhead': { fiche: 18, name: 'Extension triceps overhead câble', short: 'Overhead', muscle: 'Triceps long', type: 'i', tempo: '3-0-2-1', direct: ['triceps'], indirect: [],
       cue: 'Coudes hauts et fixes · extension complète',
       lombaires: 'prudence', consigne: 'Bras au-dessus de la tête : fente avant, fessiers serrés, côtes basses. Plus sûr encore : à genoux, dos à la poulie.', subs: ['ext-triceps'], aliases: ['Extension triceps overhead', 'Extension overhead câble'],
-      charges: { unit: 'kg', b1: [12, 12], b2: [14, 12], b3: [16, 10], an1: 22 } },
+      charges: { unit: 'kg', b1: [12, 12], b2: [14, 12], b3: [16, 12], an1: 22 } },
     'planche': { fiche: 22, name: 'Planche', short: 'Planche', muscle: 'Finisher · Gainage', type: 'k', unit: 'sec', tempo: 'Statique', direct: ['core'], indirect: [],
       cue: 'Corps gainé de la tête aux talons · fessiers serrés',
       lombaires: 'sur', consigne: 'Corps aligné ; si le bassin tombe, la série est finie.', subs: ['dead-bug'], aliases: ['Planche abdominale', 'Finisher — Planche'],
@@ -148,7 +148,7 @@
   var SESSIONS = {
     push: { id: 'push', name: 'PUSH', day: 1, label: 'Lundi', slot: 'A', focus: 'Pectoraux · Épaules · Triceps + finisher posture', items: [
       { ex: 'dev-incline', sets: 4, reps: '12-15', rest: 90, hint: '12-14 kg/main' },
-      { ex: 'elev-lat', sets: 4, reps: '12-15', rest: 60, hint: '4-6 kg' },
+      { ex: 'elev-lat', sets: 4, reps: '12-15', rest: 60, hint: '4-6 kg/main' },
       { ex: 'dev-militaire', sets: 4, reps: '10-12', rest: 90, hint: '10 kg/main' },
       { ex: 'ecarte-cable', sets: 3, reps: '12-15', rest: 75, hint: '6-8 kg/côté' },
       { ex: 'ext-triceps', sets: 4, reps: '12-15', rest: 60, hint: '12-15 kg' },
@@ -166,10 +166,10 @@
       { ex: 'bird-dog', sets: 3, reps: '10/côté', rest: 45 }
     ] },
     vshape: { id: 'vshape', name: 'V-SHAPE', day: 6, label: 'Samedi', slot: 'B', focus: 'Épaules 3D · Dos · Bras + finishers posture & core', items: [
-      { ex: 'elev-lat', sets: 4, reps: '15', rest: 60, hint: '4-6 kg' },
+      { ex: 'elev-lat', sets: 4, reps: '15', rest: 60, hint: '4-6 kg/main' },
       { ex: 'elev-lat-cable', sets: 3, reps: '15', rest: 60, hint: '2,5-5 kg/côté' },
       { ex: 'arnold-press', sets: 4, reps: '10-12', rest: 90, hint: '8-10 kg/main' },
-      { ex: 'tractions', sets: 4, reps: '5-8, arrêt à 1-2 reps de l\'échec (élastique si besoin)', rest: 120, hint: 'élastique ou 40-45 kg' },
+      { ex: 'tractions', sets: 4, reps: '5-8', rest: 120, hint: 'élastique, ou tirage vertical 40-45 kg' },
       { ex: 'dev-incline', sets: 3, reps: '10-12', rest: 90, hint: '14-16 kg/main' },
       { ex: 'curl-ez', sets: 3, reps: '10-12', rest: 75, hint: '15-20 kg' },
       { ex: 'curl-concentre', sets: 2, reps: '10-12/bras', rest: 60, hint: '8-10 kg' },
@@ -181,8 +181,8 @@
   var ORDER = ['push', 'pull', 'vshape'];
   var BY_DAY = { 1: 'push', 4: 'pull', 6: 'vshape' };          // jour de la semaine (0 = dimanche) → séance
   var OTHER_DAYS = {
-    2: { kind: 'pingpong', name: 'PING-PONG', focus: 'Club · 2 h 30 · cardio et jambes, repos du haut du corps' },
-    5: { kind: 'pingpong', name: 'PING-PONG', focus: 'Club · 2 h 30 · cardio et jambes, repos du haut du corps' }
+    2: { kind: 'pingpong', name: 'PING-PONG', focus: 'Club · 2 h 30 · cardio et jambes, pas de musculation' },
+    5: { kind: 'pingpong', name: 'PING-PONG', focus: 'Club · 2 h 30 · cardio et jambes, pas de musculation' }
   };
   var DAY_NAMES = ['Dimanche', 'Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi', 'Samedi'];
 
