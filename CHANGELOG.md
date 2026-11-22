@@ -30,7 +30,12 @@ Lecture intégrale du texte (pages rendues avec le profil privé, chaînes JavaS
 - Casse et cohérence : « Tes 6 compléments, par ordre d'importance », « À éviter », « Courbes de force », « tableau de bord », « jours de repos », pieds de page, « 160 g », libellés du profil ; noms d'ingrédients (« Tahini », « Wakamé », « Féta ») via `_prive/gen/gen_recettes_js.js`.
 
 ### Fichier privé
-- 30 corrections (fiches, posture, analyse, règles du dos) : à réimporter (Profil → Importer mon fichier privé).
+- 33 corrections (fiches, posture, analyse, règles du dos) : à réimporter (Profil → Importer mon fichier privé).
+
+### Revérification (même jour)
+- 63 constats contrôlés un par un par script : chaque texte fautif existait dans la version en ligne (`f8fad7e`) et la correction est présente ; l'autre moitié de chaque contradiction aussi.
+- Valeurs vérifiées : Ciqual 2025 (fromage blanc 0 % : 7,2 g de protéines ; haricots verts cuits : 2 g ; banane : 19,7 g de glucides), page caféine de l'EFSA (dose unique ≤ 200 mg ≈ 3 mg/kg, 400 mg/jour), historique git (« 40-45 kg » = alternative au tirage vertical depuis la v63).
+- Trouvé en plus : manifeste de l'appli (« Recomposition » → « Prise de masse lente », raccourci « Dashboard » → « Tableau de bord », « Logbook »), « dashboard » sur Projection (sans date de départ), casse des titres d'onglets, « lats/delts » restants dans l'analyse.
 
 ### Vérifié
 - 81 tests Node ; `phase6.js` 21/21 (132 liens internes) ; `etats.js`, `rogne.js`, `colonnes.js` : mêmes constats qu'avant (cible de 14 px dans la modale Séance rapide, 17 éléments rognés sur le tableau de bord), aucun nouveau.

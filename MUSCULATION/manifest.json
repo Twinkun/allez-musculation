@@ -1,7 +1,7 @@
 {
   "name": "ALLEZ — Programme Musculation",
   "short_name": "ALLEZ",
-  "description": "Programme de musculation personnalisé 12 mois. Push · Pull · V-Shape. Recomposition.",
+  "description": "Programme de musculation personnalisé 12 mois. Push · Pull · V-Shape. Prise de masse lente.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
@@ -37,7 +37,7 @@
     {
       "name": "Séance du jour",
       "short_name": "Séance",
-      "description": "Logbook : séries, charges, minuteur",
+      "description": "Carnet de séance : séries, charges, minuteur",
       "url": "./logbook.html",
       "icons": [
         {
@@ -47,8 +47,8 @@
       ]
     },
     {
-      "name": "Dashboard",
-      "short_name": "Dashboard",
+      "name": "Tableau de bord",
+      "short_name": "Tableau de bord",
       "description": "Séances de la semaine",
       "url": "./dashboard.html",
       "icons": [
