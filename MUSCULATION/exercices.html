@@ -16,6 +16,7 @@
 <script src="core.js"></script>
 <script src="data/programme.js"></script>
 <script src="data/fiches.js"></script>
+<script src="data/videos.js"></script>
 <link rel="preload" href="assets/fonts/inter-latin-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/bebas-neue-latin-400.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -118,9 +119,8 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(11,16,32,0.9
 .card-body{max-height:0;overflow:hidden;transition:max-height .5s cubic-bezier(.4,0,.2,1)}
 .ex-card.open .card-body{max-height:2200px}
 
+.vid-zone{padding:14px 14px 0;background:var(--bg-inner)}
 .yt-zone{padding:12px 18px;background:var(--bg-inner);display:flex;align-items:center;gap:12px;flex-wrap:wrap}
-.yt-btn{display:inline-flex;align-items:center;gap:7px;background:#ff0000;color:#fff;padding:8px 16px;border-radius:8px;text-decoration:none;font-size:12px;font-weight:700;transition:all .2s;white-space:nowrap}
-.yt-btn:hover{background:#cc0000;transform:scale(1.03)}
 .equip-tag{font-size:11px;color:var(--text-light);background:var(--bg-card);padding:5px 10px;border-radius:6px;border:1px solid var(--border)}
 
 .card-tabs{display:flex;border-bottom:1px solid var(--border);background:var(--bg-inner)}
@@ -301,11 +301,10 @@ button[data-f] { color: #0b1020 !important; }
 .mp.mlbl { color: #8a5800 !important; }
 .ms.mlbl { color: #1d4ed8 !important; }
 .mlbl.mp, .mlbl.ms { opacity: 1 !important; }
-.yt-btn { background: #c40000 !important; color: #fff !important; }
 </style>
 <style id="az-cibles">
 /* Cibles tactiles ≥ 44 px (phase 5) */
-.tab-btn, .yt-btn { min-height: 44px !important; display: inline-flex !important; align-items: center; }
+.tab-btn { min-height: 44px !important; display: inline-flex !important; align-items: center; }
 .search-wrap input, input[type=search], #search { min-height: 44px !important; }
 </style>
 </head>
@@ -389,7 +388,7 @@ function catLbl(c){return{push:'Push',pull:'Pull',vshape:'V-Shape',core:'Core'}[
 
 // Corps des fiches : construit à la première ouverture (BODY[id] → HTML)
 const BODY = {};
-function fillBody(id){const cb=document.getElementById('cb'+id);if(cb&&!cb.firstChild&&BODY[id])cb.innerHTML=BODY[id]();}
+function fillBody(id){const cb=document.getElementById('cb'+id);if(cb&&!cb.firstChild&&BODY[id]){cb.innerHTML=BODY[id]();ALLEZ.bind(cb);}}
 function renderCard(ex) {
   const stepsH = ex.steps.map((s,i)=>`<li><span class="snum">${i+1}</span>${s}</li>`).join('');
   const postH = ex.posture.map(p=>`<li>${p}</li>`).join('');
@@ -399,8 +398,8 @@ function renderCard(ex) {
   const scolH = ex.scol?`<div class="note-blk dos-blk"><div class="note-blk-t">🔒 NOTE PERSONNELLE · DOS</div>${ALLEZ.esc(ex.scol)}</div>`:'';
   const primL = (ex.muscles.p||[]).map(m=>`<span class="mlbl mp">${MN[m]||m}</span>`).join('');
   const secL = (ex.muscles.s||[]).map(m=>`<span class="mlbl ms">${MN[m]||m}</span>`).join('');
-  BODY[ex.id] = () => `  <div class="yt-zone">
-    <a class="yt-btn" href="https://www.youtube.com/results?search_query=${encodeURIComponent(ex.yt)}" target="_blank" rel="noopener">▶ Voir démonstration</a>
+  BODY[ex.id] = () => `${ALLEZ.video.has(ex.key) ? `  <div class="vid-zone">${ALLEZ.video.bloc(ex.key)}</div>` : ''}
+  <div class="yt-zone">
     <span class="equip-tag">🏋️ ${ex.equip}</span>
   </div>
   <div class="card-tabs">

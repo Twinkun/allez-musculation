@@ -163,3 +163,25 @@ body > .az-banners:empty { display: none; }
 
 /* Texte réservé aux lecteurs d'écran */
 .az-sr { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+/* ── 4. VIDÉOS DE DÉMONSTRATION (data/videos.js) ─────────────────── */
+/* Bloc autonome (fond clair) : lisible dans une fiche claire comme dans une fenêtre sombre */
+.az-vid { background: var(--az-carte); color: var(--az-texte); border: 1px solid var(--az-bord); border-radius: 14px; overflow: hidden; font-family: var(--az-police-texte); text-align: left; }
+.az-vid-media { position: relative; width: 100%; aspect-ratio: 16 / 9; background: var(--az-nuit); }
+.az-vid-media iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.az-vid-play { position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; margin: 0; border: 0; background: var(--az-nuit); cursor: pointer; display: block; }
+.az-vid-play img { width: 100%; height: 100%; object-fit: cover; display: block; opacity: .88; }
+.az-vid-btn { position: absolute; top: 50%; left: 50%; width: 68px; height: 68px; margin: -34px 0 0 -34px; border-radius: 50%; background: var(--az-or); color: var(--az-nuit); font-size: 28px; line-height: 68px; text-align: center; padding-left: 5px; box-sizing: border-box; box-shadow: 0 6px 22px rgba(0,0,0,.45); transition: transform .15s; }
+.az-vid-play:hover .az-vid-btn, .az-vid-play:focus-visible .az-vid-btn { transform: scale(1.08); }
+.az-vid-play:focus-visible { outline: 3px solid var(--az-or); outline-offset: -3px; }
+.az-vid-credit { font-size: 11px; color: var(--az-texte-leger); padding: 7px 14px 0; }
+.az-vid-ecart { margin: 8px 14px 0; padding: 8px 10px; border-radius: 8px; background: #fff4dd; color: #5c3b00; font-size: 13px; font-weight: 600; line-height: 1.4; }
+.az-vid-ta { padding: 10px 14px 14px; }
+.az-vid-ta-t { font-family: var(--az-police-titre); font-size: 20px; letter-spacing: .04em; color: var(--az-texte); margin-bottom: 4px; }
+.az-vid-l { list-style: none; margin: 0; padding: 0; }
+.az-vid-l li { font-size: 15px; line-height: 1.4; padding: 5px 0; border-top: 1px solid var(--az-fond-doux); color: var(--az-texte); }
+.az-vid-l li:first-child { border-top: 0; }
+.az-vid-l li.ko { color: #8e1c1c; }
+.az-vid-perso { margin-top: 8px; padding: 8px 10px; border-radius: 8px; background: #eef4ff; color: #1b2f5a; font-size: 14px; font-weight: 600; line-height: 1.4; }
+.az-modal.az-vid-sheet .az-modal-box { max-width: 640px; max-height: 94vh; padding: 14px; }
+.az-modal.az-vid-sheet .az-modal-t { margin-bottom: 10px; }
