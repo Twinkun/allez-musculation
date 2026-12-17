@@ -4,7 +4,7 @@ const fs = require('fs'), path = require('path');
 const { load, ROOT } = require('./helpers');
 const FILES = ['core.js', 'data/programme.js', 'data/fiches.js', 'data/videos.js'];
 const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
-const SANS_VIDEO = ['crunch-cable', 'dead-bug', 'bird-dog', 'hollow-body', 'vacuum', 'respiration-9090', 'oiseau-cable'];
+const SANS_VIDEO = ['crunch-cable'];
 
 test('chaque exercice du programme, de l\'échauffement et des fiches a une entrée (vidéo ou null)', () => {
   const { ALLEZ } = load({}, { files: FILES });
@@ -30,7 +30,7 @@ test('données : ids YouTube valides et uniques, « Ta version » courte (FAIS 1
     if (v.debut !== undefined) assert.ok(Number.isInteger(v.debut) && v.debut > 0, k + ' : début');
   });
   assert.equal(new Set(ids).size, ids.length, 'ids uniques');
-  assert.ok(ids.length >= 20, 'au moins 20 vidéos');
+  assert.ok(ids.length >= 28, 'au moins 28 vidéos');
 });
 
 test('sans vidéo fidèle : null (crunch câble = flexion lombaire chargée dans la vidéo)', () => {
@@ -60,6 +60,14 @@ test('bloc : façade accessible, crédit MuscleWiki, écart, contenu privé à p
   assert.match(b, /Dans la vidéo/);
   assert.match(b, /data-prive="video\.curl-ez"/);
   assert.doesNotMatch(b, /onclick/);
+});
+
+test('crédit : chaîne affichée (MuscleWiki par défaut, sinon la chaîne de la vidéo)', () => {
+  const { ALLEZ } = load({}, { files: FILES });
+  assert.match(ALLEZ.video.bloc('face-pull'), /Vidéo MuscleWiki · YouTube/);
+  assert.match(ALLEZ.video.bloc('dead-bug'), /Vidéo Hinge Health · YouTube/);
+  assert.match(ALLEZ.video.bloc('oiseau-cable'), /Vidéo Renaissance Periodization · YouTube/);
+  Object.entries(ALLEZ.VIDEOS).forEach(([k, v]) => { if (v && v.chaine !== undefined) assert.ok(v.chaine.length > 2, k); });
 });
 
 test('dépôt public : aucun mot médical ni de latéralité dans data/videos.js', () => {

@@ -348,6 +348,8 @@ button, a, [onclick], input, select, label {
 .exo-rest{font-size:.66rem;font-weight:700;background:rgba(10,158,82,.08);border:1px solid rgba(10,158,82,.2);color:var(--green);padding:2px 8px;border-radius:100px;white-space:nowrap}
 .exo-card.exo-fin{border-style:dashed}
 .exo-safe{width:100%;font-size:.72rem;line-height:1.4;color:#8a5800;background:rgba(232,150,10,.09);border-radius:8px;padding:5px 9px;margin-top:2px}
+.wu-vids{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.wu-vid{min-height:44px;padding:0 14px;border-radius:100px;border:1px solid rgba(232,150,10,.5);background:#fff;color:#8a5800;font-size:.78rem;font-weight:700;cursor:pointer;font-family:var(--f)}
 .warmup{font-size:.78rem;line-height:1.5;color:var(--text-mid);background:rgba(232,150,10,.07);border:1px solid rgba(232,150,10,.25);border-radius:12px;padding:10px 14px;margin-bottom:16px}
 .rest-actions{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:16px}
 .rest-actions .rest-next{margin-top:0;border:none;cursor:pointer;font-family:var(--f)}
@@ -700,6 +702,14 @@ function pickSess(k) {
   renderStats(); renderSession();
 }
 
+// Échauffement : un bouton ▶ par exercice qui a une vidéo (data/videos.js)
+function warmupVids() {
+  var b = ALLEZ.PROGRAM.WARMUP.etapes.filter(function(e){ return e.ex && ALLEZ.video.has(e.ex); }).map(function(e){
+    return '<button class="wu-vid" data-action="videoOuvrir" data-args="'+e.ex+'">▶ '+esc(ALLEZ.PROGRAM.displayName(ALLEZ.PROGRAM.exercise(e.ex)))+'</button>';
+  });
+  return b.length ? '<div class="wu-vids">' + b.join('') + '</div>' : '';
+}
+
 function renderSession() {
   var view = document.getElementById('viewS');
   if (!isActive()) {
@@ -720,7 +730,7 @@ function renderSession() {
   var draft = lb_draft();
   if (!draft || draft.date !== todayKey || draft.dayNum !== actDay) draft = null;
 
-  var html = staleBanner() + blockBanner() + sessPicker() + '<div class="warmup">🔥 ' + ALLEZ.PROGRAM.warmupText() + '</div>' + '<div class="sess-hd"><div>' +
+  var html = staleBanner() + blockBanner() + sessPicker() + '<div class="warmup">🔥 ' + ALLEZ.PROGRAM.warmupText() + warmupVids() + '</div>' + '<div class="sess-hd"><div>' +
     '<div class="sess-name">'+actSess.name+(forced?' <span class="sess-forced">rattrapage</span>':'')+'</div>' +
     '<div class="sess-date">'+todayLabel+'</div>' +
     '</div>' +

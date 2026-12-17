@@ -1,11 +1,12 @@
 /* ═══════════════════════════════════════════════════════════════════
    ALLEZ — data/videos.js · SOURCE UNIQUE des vidéos de démonstration
-   Vidéos de la chaîne YouTube officielle de MuscleWiki (@musclewiki),
-   lues dans l'appli par le lecteur intégré de YouTube (youtube-nocookie) :
-   aucun fichier vidéo dans ce dépôt. Intégration autorisée vérifiée pour
-   chaque id (oEmbed, auteur MuscleWiki).
+   Vidéos de la chaîne YouTube officielle de MuscleWiki (@musclewiki) et,
+   quand MuscleWiki n'a pas l'exercice, de chaînes de kinés et de coachs
+   reconnus (champ chaine). Lues dans l'appli par le lecteur intégré de
+   YouTube (youtube-nocookie) : aucun fichier vidéo dans ce dépôt.
+   Intégration autorisée vérifiée pour chaque id (oEmbed 200).
    ALLEZ.VIDEOS[key] : key = identifiant de l'exercice (data/programme.js)
-     id     : identifiant YouTube
+     id     : identifiant YouTube · chaine : auteur si ce n'est pas MuscleWiki
      debut  : seconde de départ (vidéos commentées) ; sinon lecture en boucle
      ecart  : ce qui diffère entre la vidéo et l'exercice du programme
      fais   : 1 à 3 consignes courtes · evite : 0 à 2 erreurs à éviter
@@ -102,14 +103,30 @@
       fais: ['Poulie à hauteur du nombril, de profil', 'Pousse les bras devant, tiens 2 s', 'Hanches et épaules face à l\'avant'],
       evite: ['Laisser le buste tourner vers la machine'] },
 
+    // ── AUTRES CHAÎNES (exercice absent de la chaîne MuscleWiki) ──
+    'dead-bug': { id: 'GbSC02oU3To', chaine: 'Hinge Health',
+      fais: ['Bas du dos plaqué au sol tout le long', 'Bras et jambe opposés, en expirant', 'Lent : 2-3 s pour tendre, 2-3 s pour revenir'],
+      evite: ['Bas du dos qui décolle : réduis l\'amplitude', 'Bras et jambe du même côté'] },
+    'bird-dog': { id: 'xEDnlOxeJH4', chaine: 'Hinge Health',
+      fais: ['Mains sous les épaules, genoux sous les hanches', 'Gaine le ventre avant de bouger', 'Bras et jambe opposés, tiens 1-2 s'],
+      evite: ['Bassin qui tourne : imagine un verre posé dessus', 'Monter la jambe plus haut que le bassin'] },
+    'respiration-9090': { id: 'QdkE6Tdgpvk', chaine: 'Zack Henderson',
+      ecart: 'Dans la vidéo : bras tendus vers le plafond · toi : mains sur les côtes basses pour les sentir',
+      fais: ['Pieds au mur, hanches et genoux à 90°', 'Inspire 4 s par le nez : ventre et côtés des côtes', 'Expire 6-8 s jusqu\'au bout : les côtes descendent'],
+      evite: ['Respirer avec les épaules', 'Creuser le bas du dos'] },
+    'vacuum': { id: 'vPQNERJUBlk', chaine: 'Rehab My Patient',
+      fais: ['À quatre pattes pour débuter', 'Vide tout l\'air, puis rentre le nombril vers la colonne', 'Tiens 10-20 s en respirant à peine par le nez'],
+      evite: ['Contracter les abdos comme un crunch', 'Arrondir le dos'] },
+    'hollow-body': { id: 'jLxtFNO0r50', chaine: 'Hinge Health',
+      fais: ['Bas du dos collé au sol, nombril rentré', 'Épaules et jambes décollées, en « banane » légère', 'Trop dur : plie les genoux ou monte les jambes'],
+      evite: ['Le bas du dos qui se creuse', 'Bloquer la respiration'] },
+    'oiseau-cable': { id: 'qz1OLup4W_M', chaine: 'Renaissance Periodization',
+      ecart: 'Dans la vidéo : main libre en appui sur la machine, garde-la, elle soulage le dos',
+      fais: ['Buste penché, dos plat', 'Bras presque tendu, arc vers le haut et le côté', 'Très léger, retour en 2 s'],
+      evite: ['Monter avec les trapèzes', 'Arrondir le dos'] },
+
     // ── SANS VIDÉO (animation et texte de la fiche) ──
-    'crunch-cable': null,       // la vidéo arrondit le bas du dos sous charge : contraire au programme
-    'oiseau-cable': null,       // pas de version penchée au câble fidèle sur la chaîne
-    'dead-bug': null,           // absent de la chaîne
-    'bird-dog': null,           // absent de la chaîne
-    'hollow-body': null,        // absent de la chaîne
-    'vacuum': null,             // absent de la chaîne
-    'respiration-9090': null    // absent de la chaîne
+    'crunch-cable': null        // les démonstrations arrondissent le bas du dos sous charge : contraire au programme
   };
 
   var E = A.esc || function (s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); };
@@ -135,7 +152,7 @@
           '<span class="az-vid-btn" aria-hidden="true">▶</span>' +
         '</button>' +
       '</div>' +
-      '<div class="az-vid-credit">Vidéo MuscleWiki · YouTube' + (v.debut ? ' · démarre à la démonstration' : ' · en boucle') + '</div>' +
+      '<div class="az-vid-credit">Vidéo ' + E(v.chaine || 'MuscleWiki') + ' · YouTube' + (v.debut ? ' · démarre à la démonstration' : ' · en boucle') + '</div>' +
       (v.ecart ? '<div class="az-vid-ecart">⇄ ' + E(v.ecart) + '</div>' : '') +
       '<div class="az-vid-ta"><div class="az-vid-ta-t">Ta version</div><ul class="az-vid-l">' +
         v.fais.map(function (t) { return '<li class="ok"><span aria-hidden="true">✅</span> ' + E(t) + '</li>'; }).join('') +
@@ -148,7 +165,7 @@
     var box = el.closest ? el.closest('.az-vid') : null, v = get(key); if (!box || !v) return;
     if (w.navigator && w.navigator.onLine === false) { if (A.ui) A.ui.toast('Pas de réseau : la vidéo se lit avec une connexion.'); return; }
     var media = box.querySelector('.az-vid-media'), f = w.document.createElement('iframe');
-    f.src = src(key); f.title = 'Démonstration : ' + nom(key) + ' (MuscleWiki)';
+    f.src = src(key); f.title = 'Démonstration : ' + nom(key) + ' (' + (v.chaine || 'MuscleWiki') + ')';
     f.setAttribute('allow', 'autoplay; encrypted-media; picture-in-picture; fullscreen');
     f.setAttribute('allowfullscreen', ''); f.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
     media.textContent = ''; media.appendChild(f); f.focus();
