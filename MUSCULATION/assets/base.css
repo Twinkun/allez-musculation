@@ -185,3 +185,4 @@ body > .az-banners:empty { display: none; }
 .az-vid-perso { margin-top: 8px; padding: 8px 10px; border-radius: 8px; background: #eef4ff; color: #1b2f5a; font-size: 14px; font-weight: 600; line-height: 1.4; }
 .az-modal.az-vid-sheet .az-modal-box { max-width: 640px; max-height: 94vh; padding: 14px; }
 .az-modal.az-vid-sheet .az-modal-t { margin-bottom: 10px; }
+.az-modal.az-vid-sheet { z-index: 10000; }   /* au-dessus du mode focus de la Séance */
