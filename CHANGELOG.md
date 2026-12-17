@@ -1,5 +1,16 @@
 # Journal des changements — ALLEZ
 
+## Vidéos de démonstration MuscleWiki (17/12/2026, branche `videos-musclewiki`)
+
+Objectif : voir chaque exercice exécuté parfaitement, sans quitter l'appli, et savoir d'un coup d'œil quoi faire et quoi éviter.
+
+- `data/videos.js` (nouveau, source unique) : 22 vidéos de la chaîne YouTube officielle de MuscleWiki, choisies exercice par exercice (intégration autorisée vérifiée, mouvement contrôlé sur des images de la vidéo). Lecture dans la page par le lecteur intégré `youtube-nocookie`, chargé seulement au tap ; vidéos courtes en boucle, vidéos commentées démarrées à la démonstration (tirage vertical 1:50, Arnold 0:28). Hors ligne : message, la fiche reste utilisable.
+- « Ta version » sous chaque vidéo : 3 ✅ à faire et 2 ❌ à éviter au plus, tirés des fiches, plus l'écart avec la vidéo quand il existe (barre EZ / barre droite, prise large, poulies hautes, kettlebell, haltère au lieu du câble…).
+- Sans vidéo, volontairement : crunch câble (la vidéo arrondit le bas du dos sous charge, contraire au programme), oiseau câble penché ; absents de la chaîne : dead bug, bird dog, hollow body, vacuum, respiration 90/90 (animation conservée).
+- Où : en tête de chaque fiche (Exercices, remplace la recherche YouTube), en tête de la fenêtre d'exercice de l'accueil, et dans la Séance : bouton « ▶ Voir le mouvement » sur chaque exercice et en mode focus (fenêtre au-dessus du mode focus, Échap ou Fermer arrête la vidéo).
+- Fichier privé : 13 notes courtes « Pour toi » (côté à commencer, dos, côtes basses) → à réimporter.
+- Vérifié : 88 tests Node ; `phase6.js` 21/21 ; `etats.js`, `rogne.js`, `colonnes.js` : mêmes constats qu'avant, aucun nouveau ; axe-core et cibles tactiles sur la fiche, la fenêtre de l'accueil, la Séance et la fenêtre vidéo : 0.
+
 ## Relecture cohérence et wording (22/11/2026, branche `relecture-coherence`)
 
 Lecture intégrale du texte (pages rendues avec le profil privé, chaînes JavaScript, `data/*.js`, fichier privé), confrontée au modèle (`ALLEZ.PROGRAM`, `GOALS`, `NUTRITION`, `SUPPLEMENTS`), puis correcteur orthographique (Hunspell fr) et contrôles typographiques.

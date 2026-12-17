@@ -54,7 +54,10 @@ test('actions déclaratives : chaque data-action / data-change d\'une page est d
     const t = read(p);
     const used = new Set([...t.matchAll(/data-(?:action|change)="([A-Za-z]+)"/g)].map(m => m[1]));
     if (!used.size) return;
-    const decl = (t.match(/ALLEZ\.actions\(\{([\s\S]*?)\n\}\);/) || [])[1] || '';
+    // actions de la page + actions partagées des modules data/*.js qu'elle charge (ex. videoPlay de data/videos.js)
+    const shared = [...t.matchAll(/<script src="(data\/[\w-]+\.js)"><\/script>/g)]
+      .map(m => (read(m[1]).match(/A\.actions\(\{([\s\S]*?)\}\);/) || [])[1] || '').join('\n');
+    const decl = ((t.match(/ALLEZ\.actions\(\{([\s\S]*?)\n\}\);/) || [])[1] || '') + '\n' + shared;
     used.forEach(a => assert.ok(new RegExp('\\b' + a + '\\s*:').test(decl), p + ' : action « ' + a + ' » non déclarée'));
   });
 });

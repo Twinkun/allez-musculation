@@ -18,6 +18,7 @@
 <script src="data/nutrition.js"></script>
 <script src="data/supplements.js"></script>
 <script src="data/fiches.js"></script>
+<script src="data/videos.js"></script>
       <link rel="preload" href="assets/fonts/inter-latin-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/bebas-neue-latin-400.woff2" as="font" type="font/woff2" crossorigin>
   <style>
@@ -598,6 +599,8 @@
       font-size: 0.625rem; font-weight: 700; letter-spacing: 0.2em;
       text-transform: uppercase; color: var(--gold); margin-bottom: 0.5rem;
     }
+    .ex-video:empty { display: none; }
+    .ex-video { margin: 0 0 1.1rem; }
     .ex-name {
       font-family: var(--font-display); font-size: 1.875rem; letter-spacing: 0.02em;
       color: var(--text); margin-bottom: 1.25rem; line-height: 1.1; padding-right: 2.5rem;
@@ -1127,6 +1130,7 @@ p[data-prive="index.progression"] { color: #666d7a !important; }
     </button>
     <div class="ex-tag-lbl" id="exTag"></div>
     <h3 class="ex-name" id="exName">Exercice</h3>
+    <div class="ex-video" id="exVideo"></div>
     <div class="ex-tabs" id="exTabs">
       <button class="ex-tab active" data-ti="0">Global</button>
       <button class="ex-tab" data-ti="1">Muscles</button>
@@ -1291,6 +1295,8 @@ function openExModal(key) {
     .concat(rir ? [{ val: 'RIR ' + rir, lbl: 'Proximité échec' }] : []).concat(it ? [{ val: it.rest + 's', lbl: 'Repos' }] : []);
   document.getElementById('exTag').textContent = sids.map(sid => P.SESSIONS[sid].name + ' · ' + P.SESSIONS[sid].label.toUpperCase()).join(' & ');
   document.getElementById('exName').textContent = P.displayName(e);
+  const vid = document.getElementById('exVideo');
+  vid.innerHTML = ALLEZ.video.bloc(key); ALLEZ.bind(vid);   // vidéo MuscleWiki + « Ta version » (data/videos.js), lecteur recréé à chaque ouverture
   document.getElementById('exMuscles').innerHTML = muscles.map(m => `<span class="ex-muscle ${m.type}">${m.label}</span>`).join('');
   document.getElementById('exStats').innerHTML = stats.map(x => `<div class="ex-stat"><div class="ex-stat-val">${x.val}</div><div class="ex-stat-lbl">${x.lbl}</div></div>`).join('');
   document.getElementById('exEquipLine').innerHTML = f.equip ? `<div class="ex-equip-line">🏋️ ${f.equip}</div>` : '';
@@ -1320,6 +1326,7 @@ function openExModal(key) {
 
 function closeExModal() {
   exOverlay.classList.remove('open');
+  document.getElementById('exVideo').textContent = '';   // arrête la vidéo
   document.body.style.overflow = '';
 }
 
