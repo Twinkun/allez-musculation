@@ -1,5 +1,12 @@
 # Journal des changements — ALLEZ
 
+## Vidéos : exercices restants (17/12/2026, branche `videos-complement`)
+
+- 6 vidéos de plus, absentes de la chaîne MuscleWiki : dead bug, bird dog et hollow body (Hinge Health, kinés), vacuum à quatre pattes (Rehab My Patient), respiration 90/90 pieds au mur (Zack Henderson), oiseau câble penché (Renaissance Periodization, main libre en appui sur la machine). Le crédit affiche la chaîne de chaque vidéo.
+- Toujours sans vidéo : crunch câble (les démonstrations arrondissent le bas du dos sous charge).
+- Séance : boutons ▶ dans le bandeau d'échauffement (respiration 90/90, band pull-apart, face pull).
+- Vérifié : 89 tests Node ; navigateur : 8 boutons le jeudi, 3 à l'échauffement, 28 fiches avec vidéo, 0 erreur.
+
 ## Vidéos de démonstration MuscleWiki (17/12/2026, branche `videos-musclewiki`)
 
 Objectif : voir chaque exercice exécuté parfaitement, sans quitter l'appli, et savoir d'un coup d'œil quoi faire et quoi éviter.
