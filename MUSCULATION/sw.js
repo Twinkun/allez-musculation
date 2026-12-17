@@ -16,6 +16,7 @@ const LOCAL_ASSETS = [
   './data/recettes.js',
   './data/repas.js',
   './data/supplements.js',
+  './data/videos.js',
   './analyse.html',
   './comparatif-raquettes.html',
   './dashboard.html',
