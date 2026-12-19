@@ -1,4 +1,4 @@
-const CACHE = 'allez-v77';
+const CACHE = 'allez-v78';
 
 const LOCAL_ASSETS = [
   './index.html',
