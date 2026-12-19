@@ -361,8 +361,8 @@ a.btn-log { text-decoration:none; display:inline-flex; align-items:center; }
 ══════════════════════════════ */
 @media(max-width:960px){
   :root { --sidebar-w: 0px; }
-  .sidebar { transform: translateX(-220px); width: 220px; transition: transform .28s; }
-  .sidebar.open { transform: translateX(0); box-shadow: var(--shadow-lg); }
+  .sidebar { transform: translateX(-220px); width: 220px; visibility: hidden; transition: transform .28s, visibility 0s .28s; }
+  .sidebar.open { transform: translateX(0); box-shadow: var(--shadow-lg); visibility: visible; transition: transform .28s; }
   .topbar { left: 0; }
   .main { margin-left: 0; }
   .stats-row { grid-template-columns: repeat(3,1fr); }
@@ -677,8 +677,8 @@ span[data-az="goals.leanGainHigh|+n"] { color: #088646 !important; }
     <div class="modal-title">Séance rapide</div>
     <div class="modal-sub">Enregistre ta séance pour suivre ta progression.</div>
     <div class="modal-grid">
-      <div class="inp-g">
-        <label class="inp-lbl" for="log-type">Type de séance</label>
+      <label class="inp-g">
+        <span class="inp-lbl">Type de séance</span>
         <select class="inp" id="log-type">
           <option value="push">Push — Pec + Épaules + Tri (Lundi)</option>
           <option value="pull">Pull — Dos + Biceps (Jeudi)</option>
@@ -686,25 +686,25 @@ span[data-az="goals.leanGainHigh|+n"] { color: #088646 !important; }
           <option value="legs">Ping-pong · Club (Mardi et vendredi)</option>
           <option value="other">Autre</option>
         </select>
-      </div>
-      <div class="inp-g">
-        <label class="inp-lbl" for="log-dur">Durée (min)</label>
+      </label>
+      <label class="inp-g">
+        <span class="inp-lbl">Durée (min)</span>
         <input class="inp" id="log-dur" type="number" placeholder="60" min="10" max="180">
-      </div>
-      <div class="inp-g">
-        <label class="inp-lbl" for="log-w">Poids du jour (kg)</label>
+      </label>
+      <label class="inp-g">
+        <span class="inp-lbl">Poids du jour (kg)</span>
         <input class="inp" id="log-w" type="number" step="0.1" placeholder="kg">
-      </div>
-      <div class="inp-g">
-        <label class="inp-lbl" for="log-feel">Ressenti (1-10)</label>
+      </label>
+      <label class="inp-g">
+        <span class="inp-lbl">Ressenti (1-10)</span>
         <input class="inp" id="log-feel" type="number" min="1" max="10" placeholder="7">
-      </div>
+      </label>
     </div>
     <div class="modal-full">
-      <div class="inp-g">
-        <label class="inp-lbl" for="log-note">Note / record du jour</label>
+      <label class="inp-g">
+        <span class="inp-lbl">Note / record du jour</span>
         <input class="inp" id="log-note" type="text" placeholder="ex. : développé incliné 18 kg × 10, nouveau record">
-      </div>
+      </label>
     </div>
     <div class="modal-actions">
       <button class="btn-cancel" data-action="closeModal">Annuler</button>
