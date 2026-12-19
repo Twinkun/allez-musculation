@@ -65,7 +65,8 @@ test('bloc : façade accessible, crédit MuscleWiki, écart, contenu privé à p
 test('crédit : chaîne affichée (MuscleWiki par défaut, sinon la chaîne de la vidéo)', () => {
   const { ALLEZ } = load({}, { files: FILES });
   assert.match(ALLEZ.video.bloc('face-pull'), /Vidéo MuscleWiki · YouTube/);
-  assert.match(ALLEZ.video.bloc('dead-bug'), /Vidéo Hinge Health · YouTube/);
+  assert.match(ALLEZ.video.bloc('hollow-body'), /Vidéo Hinge Health · YouTube/);
+  assert.match(ALLEZ.video.bloc('bird-dog'), /Vidéo NASM · YouTube/);
   assert.match(ALLEZ.video.bloc('oiseau-cable'), /Vidéo Renaissance Periodization · YouTube/);
   Object.entries(ALLEZ.VIDEOS).forEach(([k, v]) => { if (v && v.chaine !== undefined) assert.ok(v.chaine.length > 2, k); });
 });

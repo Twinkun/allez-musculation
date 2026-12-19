@@ -104,10 +104,10 @@
       evite: ['Laisser le buste tourner vers la machine'] },
 
     // ── AUTRES CHAÎNES (exercice absent de la chaîne MuscleWiki) ──
-    'dead-bug': { id: 'GbSC02oU3To', chaine: 'Hinge Health',
+    'dead-bug': { id: 'jbWmbhElf3Q', chaine: 'Experience Life',
       fais: ['Bas du dos plaqué au sol tout le long', 'Bras et jambe opposés, en expirant', 'Lent : 2-3 s pour tendre, 2-3 s pour revenir'],
       evite: ['Bas du dos qui décolle : réduis l\'amplitude', 'Bras et jambe du même côté'] },
-    'bird-dog': { id: 'xEDnlOxeJH4', chaine: 'Hinge Health',
+    'bird-dog': { id: 'ZdAHe9_HeEw', chaine: 'NASM',
       fais: ['Mains sous les épaules, genoux sous les hanches', 'Gaine le ventre avant de bouger', 'Bras et jambe opposés, tiens 1-2 s'],
       evite: ['Bassin qui tourne : imagine un verre posé dessus', 'Monter la jambe plus haut que le bassin'] },
     'respiration-9090': { id: 'QdkE6Tdgpvk', chaine: 'Zack Henderson',

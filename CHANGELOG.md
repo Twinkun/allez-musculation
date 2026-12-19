@@ -1,5 +1,10 @@
 # Journal des changements — ALLEZ
 
+## Vidéos plus courtes (19/12/2026)
+
+- Dead bug : clip de 15 s (Experience Life) au lieu de 1:13 ; bird dog : clip de 26 s (NASM) au lieu de 1:24. Studio, vue de profil, sans discours.
+- Gardés après comparaison : tirage vertical et Arnold press MuscleWiki (clips courts trouvés moins clairs), hollow body, 90/90 et oiseau câble (clips courts moins fidèles à la version du programme).
+
 ## Séance « sans réfléchir » et finitions (19/12/2026)
 
 - Séance : la barre du bas propose « ▶ COMMENCER » (mode focus) tant qu'aucune série n'est cochée, puis « SAUVEGARDER ».
