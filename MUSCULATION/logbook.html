@@ -378,6 +378,9 @@ button, a, [onclick], input, select, label {
 .draft-warn[hidden]{display:none}
 .hist-sub{font-weight:600;color:#0f4aa8;font-size:.74rem}
 .frir-b.on{background:#e8960a;border-color:#e8960a;color:#000}
+.frir-b.cible:not(.on){border:2px solid #e8960a;color:#f0b13a}
+.fnext{margin-top:16px;font-size:14px;line-height:1.45;color:#d6d9df;text-align:center;max-width:320px}
+.fnext b{color:#f0b13a;font-weight:700;letter-spacing:.04em}
 @media(max-width:768px){
   .hero{padding:26px 18px 20px}
   .hero-stats{display:grid;grid-template-columns:1fr 1fr;gap:8px}
@@ -481,6 +484,7 @@ function exEntry(exo, sets) {
   if (exo.remplace) o.remplace = exo.remplace;
   return o;
 }
+function topNum(r) { var m = String(r).split('/')[0].match(/\d+/g); return m ? +m[m.length-1] : 10; }
 function firstNum(r) { var m = /\d+/.exec(String(r)); return m ? +m[0] : 10; }
 
 var todayNum    = new Date().getDay();
@@ -761,7 +765,10 @@ function renderSession() {
       dSets = lastExo.sets.slice(0, Math.max(nSets, 1)).map(function(s){ return { reps: sug && sug.reps ? sug.reps : s.reps, kg: sug ? sug.kg : (s.kg || 0), done: false }; });
       while (dSets.length < nSets) dSets.push({ reps: dSets[dSets.length-1].reps, kg: dSets[dSets.length-1].kg, done: false });
     } else {
-      for (var i = 0; i < nSets; i++) dSets.push({ reps: firstNum(exo.reps), kg: 0, done: false });
+      // Première fois : charge de départ du programme (bas de la fourchette indiquée), à ajuster avec − / +
+      // Bloc 1 (apprentissage) : haut de la fourchette de répétitions, comme le dit la consigne du bloc
+      var reps0 = code === 'B1' ? topNum(exo.reps) : firstNum(exo.reps);
+      for (var i = 0; i < nSets; i++) dSets.push({ reps: reps0, kg: (isT || exo.bw) ? 0 : startKg(exo), done: false });
     }
 
     var lastStr = lastExo ? P.resume(lastExo.sets, exo.unit) : '';
@@ -826,6 +833,7 @@ function renderSession() {
 }
 
 // Charge indicative de départ (programme) en indice, tant qu'aucune charge n'est saisie
+function startKg(exo) { var m = /^\s*(\d+(?:[.,]\d+)?)(?:\s*-\s*\d+(?:[.,]\d+)?)?\s*kg/i.exec(exo.hint || ''); return m ? parseFloat(m[1].replace(',', '.')) : 0; }
 function hintKg(exo) { var m = String(exo.hint || '').match(/\d+(?:[.,]\d+)?(?:\s*-\s*\d+(?:[.,]\d+)?)?/); return m ? m[0].replace(/\s/g, '') : 'kg'; }
 function rowHTML(ei, si, reps, kg, done, exo, rir) {
   var isT = isTimeEx(exo), noKg = isT || exo.bw;
@@ -923,6 +931,9 @@ function updateSaveSub() {
   var total = document.querySelectorAll('#viewS .set-row').length;
   var done  = document.querySelectorAll('#viewS .set-row.done').length;
   document.getElementById('saveSub').textContent = done + ' / ' + total + ' séries cochées';
+  // Rien de coché : l'action utile est de commencer (mode focus), pas de sauvegarder
+  var sb = document.getElementById('saveBtn'), go = !done && total > 0 && isActive();
+  if (sb) { sb.textContent = go ? '▶ COMMENCER' : 'SAUVEGARDER'; sb.setAttribute('data-action', go ? 'enterFocus' : 'saveSession'); }
   var fill = document.getElementById('saveProg'); if (fill) fill.style.width = (total ? Math.round(done/total*100) : 0) + '%';
 }
 
@@ -1081,8 +1092,9 @@ function fRender() {
       '<div class="finp-label">KG (± '+String(kStep).replace('.', ',')+')</div></div>';
   }
   if (rirFor(exo)) {
-    inputsHTML += '<div class="frir" role="group" aria-label="RIR : répétitions gardées en réserve"><span class="finp-label">RIR</span>' +
-      [0,1,2,3,4].map(function(v){ return '<button class="frir-b'+(rirVal !== '' && +rirVal === v ? ' on' : '')+'" data-action="fSetRir" data-args="'+v+'">'+(v === 4 ? '4+' : v)+'</button>'; }).join('') + '</div>';
+    var rirCible = parseInt(rirFor(exo), 10);
+    inputsHTML += '<div class="frir" role="group" aria-label="RIR : répétitions gardées en réserve, objectif '+rirFor(exo)+'"><span class="finp-label">RIR<br>vise '+esc(rirFor(exo))+'</span>' +
+      [0,1,2,3,4].map(function(v){ return '<button class="frir-b'+(rirVal !== '' && +rirVal === v ? ' on' : '')+(v === rirCible ? ' cible' : '')+'" data-action="fSetRir" data-args="'+v+'">'+(v === 4 ? '4+' : v)+'</button>'; }).join('') + '</div>';
   }
   document.getElementById('fInputs').innerHTML = inputsHTML;
 
@@ -1097,6 +1109,7 @@ function fRender() {
   btn.className = 'faction' + (isDone ? ' fdone' : '');
 
   var inRest = fPhase === 'rest';
+  document.getElementById('fNext').innerHTML = inRest ? fNextText(exo, rows, total) : '';
   document.getElementById('fInputs').style.display   = inRest ? 'none' : 'flex';
   document.getElementById('fTimer').style.display    = inRest ? 'flex' : 'none';
   document.getElementById('fActionBtn').style.display = inRest ? 'none' : 'block';
@@ -1108,6 +1121,18 @@ function fRender() {
     dots += '<div class="'+cls+'"></div>';
   }
   document.getElementById('fDots').innerHTML = dots;
+}
+
+// Pendant le repos : la série suivante (ou le prochain exercice) avec reps et charge prévues
+function fNextText(exo, rows, total) {
+  var e = exo, r = rows[fSetIdx+1], n = fSetIdx+2, nouveau = false;
+  if (fSetIdx+1 >= total) {
+    if (fExIdx+1 >= EXS.length) return '';
+    e = EXS[fExIdx+1]; r = document.querySelectorAll('#rows'+(fExIdx+1)+' .set-row')[0]; n = 1; nouveau = true;
+  }
+  var reps = r ? (r.querySelector('[data-t="reps"]').value || firstNum(e.reps)) : firstNum(e.reps);
+  var kEl = r ? r.querySelector('[data-t="kg"]') : null, kg = kEl && !kEl.readOnly ? kEl.value : '';
+  return '<b>ENSUITE</b> · ' + (nouveau ? esc(e.name) + ' · ' : '') + 'série ' + n + ' : ' + esc(reps) + (isTimeEx(e) ? ' s' : ' reps') + (kg && +kg > 0 ? ' × ' + esc(String(kg).replace('.', ',')) + ' kg' : '');
 }
 
 function fSyncToLogbook() {
@@ -1450,6 +1475,7 @@ renderSession();
       </div>
       <div class="ftimer-lbl">REPOS</div>
       <div class="fskip-row"><button class="fskip" data-action="fAddTime" data-args="30">+30 S</button><button class="fskip" data-action="fSkipTimer">PASSER ›</button></div>
+      <div class="fnext" id="fNext" aria-live="polite"></div>
     </div>
 
     <!-- Action -->

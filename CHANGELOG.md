@@ -1,5 +1,13 @@
 # Journal des changements — ALLEZ
 
+## Séance « sans réfléchir » et finitions (19/12/2026)
+
+- Séance : la barre du bas propose « ▶ COMMENCER » (mode focus) tant qu'aucune série n'est cochée, puis « SAUVEGARDER ».
+- Première fois sur un exercice : charge de départ préremplie (bas de la fourchette indiquée) et, au bloc 1, répétitions au haut de la fourchette, comme le dit la consigne du bloc.
+- Mode focus : RIR visé affiché (« vise 3 ») et bouton cible entouré ; pendant le repos, « ENSUITE · série 2 : 12 reps × 40 kg » ou le prochain exercice.
+- Tableau de bord : libellés de la séance rapide dans des zones de tap de 44 px ; menu latéral fermé inactif sur mobile (n'était pas visible mais restait atteignable au clavier).
+- Vérifié : 94 tests Node ; séance du jeudi complète au navigateur (37 taps pour 20 séries, sauvegarde, 0 erreur) ; etats.js 181 contrôles 0 constat ; rogne.js 0 élément rogné ; phase6 OK.
+
 ## Contenu privé automatique (19/12/2026)
 
 - Plus de réimport du fichier privé à chaque mise à jour : il est publié chiffré (`data/prive.enc.json`, AES-GCM 256) et l'appli le déchiffre seule, avec la clé reçue lors d'un dernier import.
