@@ -1,5 +1,11 @@
 # Journal des changements — ALLEZ
 
+## Contenu privé automatique (19/12/2026)
+
+- Plus de réimport du fichier privé à chaque mise à jour : il est publié chiffré (`data/prive.enc.json`, AES-GCM 256) et l'appli le déchiffre seule, avec la clé reçue lors d'un dernier import.
+- `outils/chiffre-prive.js`, lancé par `publier-v2.cmd` ; `ALLEZ.syncPrive()` dans `core.js` ; un import sans clé garde la clé déjà présente.
+- Vérifié : 94 tests Node ; navigateur : 87 blocs récupérés et identiques au fichier privé, pas de nouveau déchiffrement si la version n'a pas changé, 0 erreur.
+
 ## Vidéos : exercices restants (17/12/2026, branche `videos-complement`)
 
 - 6 vidéos de plus, absentes de la chaîne MuscleWiki : dead bug, bird dog et hollow body (Hinge Health, kinés), vacuum à quatre pattes (Rehab My Patient), respiration 90/90 pieds au mur (Zack Henderson), oiseau câble penché (Renaissance Periodization, main libre en appui sur la machine). Le crédit affiche la chaîne de chaque vidéo.

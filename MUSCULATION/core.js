@@ -438,6 +438,8 @@
       var hor = {}; var hs = typeOf(d.prive.horaires) === 'object' ? d.prive.horaires : {};
       Object.keys(hs).forEach(function (k) { if (/^([01]?\d|2[0-3]):[0-5]\d$/.test(hs[k])) hor[k.slice(0, 10)] = hs[k]; });
       out.prive = { schemaVersion: 1, blocs: blocs, horaires: hor }; sum.prive = nb; sum.sections.push('prive');
+      if (typeof d.prive.cle === 'string' && CLE_RE.test(d.prive.cle)) out.prive.cle = d.prive.cle;
+      if (typeof d.prive.v === 'string') out.prive.v = d.prive.v.slice(0, 40);
     }
     if (d.start_date !== undefined) { out.start_date = d.start_date; sum.start_date = d.start_date; sum.sections.push('start_date'); }
     ['courses_sel', 'pingpong_matches', 'pingpong_obj', 'pingpong_video', 'logbook_draft', 'day_plans'].forEach(function (k) { if (d[k] !== undefined && d[k] !== null) { out[k] = d[k]; sum.sections.push(k); } });
@@ -457,7 +459,7 @@
       jSave(j);
     }
     if (data.profile) { lsSet(PROFILE_KEY, data.profile); cache.raw = undefined; }
-    if (data.prive) lsSet('px_prive', data.prive);
+    if (data.prive) { var old = lsGet('px_prive', null); if (!data.prive.cle && old && old.cle) data.prive.cle = old.cle; lsSet('px_prive', data.prive); }
     if (data.start_date !== undefined) setStartISO(data.start_date);
     SIMPLE.forEach(function (b) { if (data[b[0]] !== undefined) lsSet(b[1], data[b[0]]); });
     if (data.day_plans) Object.keys(data.day_plans).forEach(function (i) { if (/^[0-6]$/.test(i)) lsSet('px_day_plan_' + i, data.day_plans[i]); });
@@ -540,6 +542,34 @@
     var sign = f.charAt(0) === '+', k = sign ? f.slice(1) : f;
     var s = k === 'n' ? num(Math.abs(v), 1).replace(/,0$/, '') : k === 'int' ? int(Math.abs(v)) : num(Math.abs(v), +k || 0);
     return (v < 0 ? '−' : sign ? '+' : '') + s;
+  }
+  // ── CONTENU PRIVÉ AUTOMATIQUE ──────────────────────────────────────
+  // data/prive.enc.json = contenu privé chiffré (AES-GCM, outils/chiffre-prive.js). La clé arrive
+  // une seule fois par l'import du fichier privé (prive.cle) ; ensuite chaque nouvelle version
+  // publiée est déchiffrée ici, sans réimport. Sans clé ou en cas d'échec : rien ne change.
+  var CLE_RE = /^[A-Za-z0-9_-]{43}$/;
+  function octets(s) {
+    s = s.replace(/-/g, '+').replace(/_/g, '/'); while (s.length % 4) s += '=';
+    var bin = w.atob(s), u = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i);
+    return u;
+  }
+  function syncPrive() {
+    var p = lsGet('px_prive', null), c = w.crypto && w.crypto.subtle;
+    if (!p || typeof p.cle !== 'string' || !CLE_RE.test(p.cle) || !c || !w.fetch) return Promise.resolve(false);
+    return w.fetch('data/prive.enc.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (e) {
+      if (!e || e.format !== 1 || typeof e.v !== 'string' || e.v === p.v) return false;
+      return c.importKey('raw', octets(p.cle), { name: 'AES-GCM' }, false, ['decrypt'])
+        .then(function (k) { return c.decrypt({ name: 'AES-GCM', iv: octets(e.iv) }, k, octets(e.data)); })
+        .then(function (buf) {
+          var r = parseBackup(JSON.stringify({ prive: JSON.parse(new w.TextDecoder().decode(buf)) }));
+          if (!r.ok || !r.data.prive) return false;
+          var np = r.data.prive; np.cle = p.cle; np.v = e.v.slice(0, 40);
+          lsSet('px_prive', np);
+          if (doc) bind();
+          return true;
+        });
+    }).catch(function () { return false; });
   }
   function prive(key) { var p = lsGet('px_prive', null); var v = p && p.blocs ? p.blocs[key] : null; return typeof v === 'string' ? v : null; }
   // Assainit le HTML du contenu privé importé : liste blanche de balises, aucun script ni lien
@@ -806,7 +836,7 @@
   }
   // Animations de chiffres et défilements : désactivées si l'utilisateur réduit les animations
   function reduceMotion() { return !!(w.matchMedia && w.matchMedia('(prefers-reduced-motion: reduce)').matches); }
-  function onReady() { injectNav(); bind(); reminders(); }
+  function onReady() { injectNav(); bind(); reminders(); syncPrive(); }
   // Service worker après le chargement complet : sa précache ne concurrence pas le premier affichage
   if (doc) { if (doc.readyState === 'complete') registerSW(); else w.addEventListener('load', registerSW); }
   if (doc) { if (doc.readyState === 'loading') doc.addEventListener('DOMContentLoaded', onReady); else onReady(); }
@@ -822,7 +852,7 @@
     measures: measures, lastMeasure: lastMeasure, measureISO: measureISO,
     backup: { build: buildBackup, parse: parseBackup, apply: applyBackup, due: backupDue, mark: markBackup, summaryLines: summaryLines },
     exportData: exportData, importData: importData, dataCount: dataCount, requestPersist: requestPersist, isPersisted: function () { return persisted; },
-    value: value, bind: bind, prive: prive, hourText: hourText, sanitizeInto: sanitizeInto, ui: ui,
+    value: value, bind: bind, prive: prive, syncPrive: syncPrive, hourText: hourText, sanitizeInto: sanitizeInto, ui: ui,
     renderStartCard: renderStartCard, injectCSS: injectCSS, rappels: reminders, NAV: NAV, reduceMotion: reduceMotion, actions: actions,
     _legacyEntries: legacyEntries, _mergeLegacy: mergeLegacy, _cleanSession: cleanSession
   };
